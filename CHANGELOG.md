@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased](https://github.com/Pollora/pollora/compare/v13.44.4...main)
 
+### Security
+
+- `composer.lock` pins `pollora/media` 0.10.1, which fixes private media readable without authorization and deletions of library files ([GHSA-x72x-c9p5-cjx5](https://github.com/Pollora/media/security/advisories/GHSA-x72x-c9p5-cjx5)). An existing project runs `composer update pollora/media`, then the repair steps of the advisory.
+
+### Changed
+
+- `composer.lock` pins Laravel 13.45.0.
+- `package-lock.json` pins `ws` 8.23.1 ([GHSA-37g9-w4hg-h9qr](https://github.com/advisories/GHSA-37g9-w4hg-h9qr)).
+
 ## [v13.44.4](https://github.com/Pollora/pollora/compare/v13.44.3...v13.44.4) - 2026-11-27
 
 ### Security
