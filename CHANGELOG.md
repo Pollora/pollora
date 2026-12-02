@@ -5,7 +5,18 @@ All notable changes to the Pollora skeleton will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased](https://github.com/Pollora/pollora/compare/v13.44.5...main)
+## [Unreleased](https://github.com/Pollora/pollora/compare/v13.45.0...main)
+
+## [v13.45.0](https://github.com/Pollora/pollora/compare/v13.44.5...v13.45.0) - 2026-12-02
+
+### Added
+
+- `config/pollora/ajax.php` turns the nonce check of AJAX actions on by default: an `#[Ajax]` action that declares neither `nonce:` / `->requireNonce()` nor `nonce: false` / `->withoutNonce()` refuses a request without a valid nonce for its action name, guests included. An existing project is not affected; to adopt it, add the file and give each action its choice.
+
+### Changed
+
+- Requires `pollora/framework` [^13.45.0](https://github.com/Pollora/framework/releases/tag/v13.45.0) and `laravel/framework` ^13.45.
+- `composer.lock` pins `pollora/ajax` [2.0.1](https://github.com/Pollora/ajax/releases/tag/v2.0.1) and the current releases of the other dependencies, among them `pollora/wp-cli` 0.2.0.
 
 ## [v13.44.5](https://github.com/Pollora/pollora/compare/v13.44.4...v13.44.5) - 2026-12-02
 
