@@ -4036,16 +4036,16 @@
         },
         {
             "name": "pollora/ajax",
-            "version": "v1.3.0",
+            "version": "v1.3.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Pollora/ajax.git",
-                "reference": "9cd4dcc861143cb09897551b3f73046a7184b639"
+                "reference": "84f4b244637b8e5423b32de0bfd948552571481a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Pollora/ajax/zipball/9cd4dcc861143cb09897551b3f73046a7184b639",
-                "reference": "9cd4dcc861143cb09897551b3f73046a7184b639",
+                "url": "https://api.github.com/repos/Pollora/ajax/zipball/84f4b244637b8e5423b32de0bfd948552571481a",
+                "reference": "84f4b244637b8e5423b32de0bfd948552571481a",
                 "shasum": ""
             },
             "require": {
@@ -4077,9 +4077,10 @@
             "description": "A modern PHP package for WordPress AJAX action management with fluent API",
             "support": {
                 "issues": "https://github.com/Pollora/ajax/issues",
-                "source": "https://github.com/Pollora/ajax/tree/v1.3.0"
+                "source": "https://github.com/Pollora/ajax/tree/v1.3.1"
             },
-            "time": "2026-11-18T17:17:56+00:00"
+            "time": "2026-12-02T10:35:16+00:00",
+            "published-time": "2026-12-02T10:35:46+00:00"
         },
         {
             "name": "pollora/assets",

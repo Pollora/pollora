@@ -14,6 +14,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - `composer.lock` pins Laravel 13.45.0.
+- `composer.lock` pins `pollora/ajax` [1.3.1](https://github.com/Pollora/ajax/releases/tag/v1.3.1), which fixes the registration of `#[Ajax]` actions on `admin-ajax.php`. An existing project runs `composer update pollora/ajax`.
 - `package-lock.json` pins `ws` 8.23.1 ([GHSA-37g9-w4hg-h9qr](https://github.com/advisories/GHSA-37g9-w4hg-h9qr)).
 
 ## [v13.44.4](https://github.com/Pollora/pollora/compare/v13.44.3...v13.44.4) - 2026-11-27
