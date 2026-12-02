@@ -2187,16 +2187,16 @@
         },
         {
             "name": "laravel/framework",
-            "version": "v13.44.1",
+            "version": "v13.45.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/laravel/framework.git",
-                "reference": "8a8c4a84852869e13190d89f9da873cd9a70f14c"
+                "reference": "d511e1f6376ba37d2de4bd30cefc4acbd1b800ea"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/laravel/framework/zipball/8a8c4a84852869e13190d89f9da873cd9a70f14c",
-                "reference": "8a8c4a84852869e13190d89f9da873cd9a70f14c",
+                "url": "https://api.github.com/repos/laravel/framework/zipball/d511e1f6376ba37d2de4bd30cefc4acbd1b800ea",
+                "reference": "d511e1f6376ba37d2de4bd30cefc4acbd1b800ea",
                 "shasum": ""
             },
             "require": {
@@ -2416,7 +2416,8 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2026-11-24T16:10:06+00:00"
+            "time": "2026-12-01T17:10:21+00:00",
+            "published-time": "2026-12-01T17:10:33+00:00"
         },
         {
             "name": "laravel/prompts",
@@ -4774,16 +4775,16 @@
         },
         {
             "name": "pollora/media",
-            "version": "v0.10.0",
+            "version": "v0.10.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Pollora/media.git",
-                "reference": "f407e2730c31c4ff9a9835dc99f87e76ccec6fc0"
+                "reference": "bb3f4b7725c9fdc83e903b7ecfb6679aab3b15cf"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Pollora/media/zipball/f407e2730c31c4ff9a9835dc99f87e76ccec6fc0",
-                "reference": "f407e2730c31c4ff9a9835dc99f87e76ccec6fc0",
+                "url": "https://api.github.com/repos/Pollora/media/zipball/bb3f4b7725c9fdc83e903b7ecfb6679aab3b15cf",
+                "reference": "bb3f4b7725c9fdc83e903b7ecfb6679aab3b15cf",
                 "shasum": ""
             },
             "require": {
@@ -4793,14 +4794,14 @@
                 "psr/log": "^3.0"
             },
             "require-dev": {
-                "antecedent/patchwork": "^2.2",
+                "antecedent/patchwork": "dev-master#d588654e5c1304810b038db2b5c98d39b6f76c61 as 2.2.6",
                 "brain/monkey": "^2.7",
                 "laravel/pint": "^1.22.1",
                 "mockery/mockery": "^1.6.12",
                 "pestphp/pest": "^3.8.2",
                 "php-stubs/wp-cli-stubs": "dev-master",
                 "phpstan/phpstan": "^2.1.16",
-                "pollora/harness": "^0.1.35",
+                "pollora/harness": "^0.1.41",
                 "szepeviktor/phpstan-wordpress": "^2.0"
             },
             "suggest": {
@@ -4836,7 +4837,8 @@
                 "issues": "https://github.com/Pollora/media/issues",
                 "source": "https://github.com/Pollora/media"
             },
-            "time": "2026-11-24T07:50:45+00:00"
+            "time": "2026-12-02T09:53:09+00:00",
+            "published-time": "2026-12-02T09:53:37+00:00"
         },
         {
             "name": "pollora/meta",
