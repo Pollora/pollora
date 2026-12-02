@@ -14,6 +14,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - `composer.lock` pins Laravel 13.45.0.
+- `package-lock.json` pins `ws` 8.23.1 ([GHSA-37g9-w4hg-h9qr](https://github.com/advisories/GHSA-37g9-w4hg-h9qr)).
 
 ## [v13.44.4](https://github.com/Pollora/pollora/compare/v13.44.3...v13.44.4) - 2026-11-27
 
