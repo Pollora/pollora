@@ -107,9 +107,7 @@ function http(string $url, array $post = [], bool $followRedirects = true): arra
     $error = curl_error($ch);
     curl_close($ch);
 
-    if ($response === false) {
-        throw new RuntimeException("request to {$url} failed: {$error}");
-    }
+    throw_if($response === false, new RuntimeException("request to {$url} failed: {$error}"));
 
     return [
         'status' => $status,
@@ -137,9 +135,7 @@ function probe(string $url, string $method = 'GET'): array
         CURLOPT_USERAGENT => 'pollora-install-tests',
     ]);
 
-    if (curl_exec($ch) === false) {
-        throw new RuntimeException("{$method} {$url} failed: ".curl_error($ch));
-    }
+    throw_if(curl_exec($ch) === false, new RuntimeException("{$method} {$url} failed: ".curl_error($ch)));
 
     $result = [
         'status' => (int) curl_getinfo($ch, CURLINFO_HTTP_CODE),
@@ -195,9 +191,7 @@ function wpRaw(string $args): array
     $descriptors = [1 => ['pipe', 'w'], 2 => ['pipe', 'w']];
     $process = proc_open('wp '.$args.' 2>&1', $descriptors, $pipes, base_path());
 
-    if (! is_resource($process)) {
-        throw new RuntimeException("could not run: wp {$args}");
-    }
+    throw_unless(is_resource($process), new RuntimeException("could not run: wp {$args}"));
 
     $out = stream_get_contents($pipes[1]) ?: '';
     fclose($pipes[1]);
@@ -211,9 +205,7 @@ function wp(string $args): string
 {
     $result = wpRaw($args);
 
-    if ($result['code'] !== 0) {
-        throw new RuntimeException("wp {$args} failed: {$result['out']}");
-    }
+    throw_if($result['code'] !== 0, new RuntimeException("wp {$args} failed: {$result['out']}"));
 
     return $result['out'];
 }
@@ -243,9 +235,7 @@ function siteUrl(string $path = '/'): string
     if ($base === null) {
         $base = getenv('POLLORA_TEST_URL') ?: wpOption('home');
 
-        if (! $base) {
-            throw new RuntimeException('cannot determine the site URL: set POLLORA_TEST_URL');
-        }
+        throw_unless($base, new RuntimeException('cannot determine the site URL: set POLLORA_TEST_URL'));
 
         $base = rtrim($base, '/');
     }
