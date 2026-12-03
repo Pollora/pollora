@@ -59,9 +59,7 @@ final class Skipped extends RuntimeException {}
  */
 function skipUnless(bool $available, string $reason): void
 {
-    if (! $available) {
-        throw new Skipped($reason);
-    }
+    throw_unless($available, new Skipped($reason));
 }
 
 function test(string $name, callable $fn): void

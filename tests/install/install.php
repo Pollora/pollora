@@ -14,9 +14,7 @@ function run(string $command, ?string $cwd = null): array
     $descriptors = [1 => ['pipe', 'w'], 2 => ['pipe', 'w']];
     $process = proc_open($command.' 2>&1', $descriptors, $pipes, $cwd ?? base_path());
 
-    if (! is_resource($process)) {
-        throw new RuntimeException("could not run: {$command}");
-    }
+    throw_unless(is_resource($process), new RuntimeException("could not run: {$command}"));
 
     $out = stream_get_contents($pipes[1]) ?: '';
     fclose($pipes[1]);
@@ -64,16 +62,12 @@ function resetDatabase(): void
     echo "  \033[2m→ dropping the database\033[0m\n";
     $reset = run('wp db reset --yes');
 
-    if ($reset['code'] !== 0) {
-        throw new RuntimeException("wp db reset failed: {$reset['out']}");
-    }
+    throw_if($reset['code'] !== 0, new RuntimeException("wp db reset failed: {$reset['out']}"));
 
     echo "  \033[2m→ running Laravel migrations\033[0m\n";
     $migrate = run('php artisan migrate --force --no-interaction');
 
-    if ($migrate['code'] !== 0) {
-        throw new RuntimeException("artisan migrate failed: {$migrate['out']}");
-    }
+    throw_if($migrate['code'] !== 0, new RuntimeException("artisan migrate failed: {$migrate['out']}"));
 }
 
 /**
@@ -97,12 +91,10 @@ function removeThemes(): void
     $holding = themesHoldingArea();
     echo "  \033[2m→ moving themes/ aside\033[0m\n";
 
-    if (is_dir($holding)) {
-        throw new RuntimeException(
-            "{$holding} already exists: a previous run did not restore themes/. "
-            .'Move its contents back into themes/ before running this again.'
-        );
-    }
+    throw_if(is_dir($holding), new RuntimeException(
+        "{$holding} already exists: a previous run did not restore themes/. "
+        .'Move its contents back into themes/ before running this again.'
+    ));
 
     run('mkdir -p '.escapeshellarg($holding));
 
@@ -146,13 +138,9 @@ function installViaWebWizard(string $baseUrl, array $credentials): void
 
     $step1 = http($baseUrl.'/cms/wp-admin/install.php');
 
-    if ($step1['status'] !== 200) {
-        throw new RuntimeException("the installer did not answer: HTTP {$step1['status']}");
-    }
+    throw_if($step1['status'] !== 200, new RuntimeException("the installer did not answer: HTTP {$step1['status']}"));
 
-    if (str_contains($step1['body'], 'Already Installed') || str_contains($step1['body'], 'already installed')) {
-        throw new RuntimeException('WordPress is already installed — the reset did not take');
-    }
+    throw_if(str_contains($step1['body'], 'Already Installed') || str_contains($step1['body'], 'already installed'), new RuntimeException('WordPress is already installed — the reset did not take'));
 
     $response = http($baseUrl.'/cms/wp-admin/install.php?step=2', [
         'weblog_title' => $credentials['title'],
@@ -165,9 +153,7 @@ function installViaWebWizard(string $baseUrl, array $credentials): void
         'language' => '',
     ]);
 
-    if ($response['status'] !== 200) {
-        throw new RuntimeException("the wizard answered HTTP {$response['status']}");
-    }
+    throw_if($response['status'] !== 200, new RuntimeException("the wizard answered HTTP {$response['status']}"));
 
     $succeeded = str_contains($response['body'], 'wp-login.php')
         || stripos($response['body'], 'Success') !== false;
@@ -205,15 +191,11 @@ function scaffoldTheme(string $name = 'default'): void
         .' --theme-author=Pollora --theme-description='.escapeshellarg('Install scenario theme')
         .' --theme-version=1.0.0 --no-interaction');
 
-    if ($result['code'] !== 0) {
-        throw new RuntimeException("pollora:make:theme failed: {$result['out']}");
-    }
+    throw_if($result['code'] !== 0, new RuntimeException("pollora:make:theme failed: {$result['out']}"));
 
     $activated = run('wp theme activate '.escapeshellarg($name));
 
-    if ($activated['code'] !== 0) {
-        throw new RuntimeException("could not activate the {$name} theme: {$activated['out']}");
-    }
+    throw_if($activated['code'] !== 0, new RuntimeException("could not activate the {$name} theme: {$activated['out']}"));
 }
 
 /**
@@ -231,9 +213,7 @@ function installViaArtisan(array $credentials): void
         .' --admin-password='.escapeshellarg($credentials['password'])
         .' --locale=en_US --public=false --no-interaction');
 
-    if ($result['code'] !== 0) {
-        throw new RuntimeException("pollora:install failed: {$result['out']}");
-    }
+    throw_if($result['code'] !== 0, new RuntimeException("pollora:install failed: {$result['out']}"));
 
     generateThemeIfTagsWereRefused($result['out']);
 }
@@ -247,9 +227,7 @@ function latestThemeTag(): string
 {
     $result = run('php tests/install/latest-template-tag.php pollora/theme-default');
 
-    if ($result['code'] !== 0) {
-        throw new RuntimeException($result['out']);
-    }
+    throw_if($result['code'] !== 0, new RuntimeException($result['out']));
 
     return $result['out'];
 }
@@ -272,9 +250,7 @@ function generateThemeIfTagsWereRefused(string $installOutput): void
     $result = run('php artisan pollora:make:theme default --repository=pollora/theme-default'
         .' --repo-version='.escapeshellarg($tag).' --activate --no-interaction');
 
-    if ($result['code'] !== 0) {
-        throw new RuntimeException("pollora:make:theme failed: {$result['out']}");
-    }
+    throw_if($result['code'] !== 0, new RuntimeException("pollora:make:theme failed: {$result['out']}"));
 }
 
 /**
@@ -307,15 +283,11 @@ function installViaArtisanAgainst(string $url, array $credentials): array
     $env = base_path().'/.env';
     $original = file_get_contents($env);
 
-    if ($original === false) {
-        throw new RuntimeException('cannot read .env');
-    }
+    throw_if($original === false, new RuntimeException('cannot read .env'));
 
     $rewritten = preg_replace('/^APP_URL=.*$/m', 'APP_URL='.$url, $original);
 
-    if ($rewritten === null || $rewritten === $original) {
-        throw new RuntimeException('APP_URL is not set in .env, so it cannot be pointed anywhere');
-    }
+    throw_if($rewritten === null || $rewritten === $original, new RuntimeException('APP_URL is not set in .env, so it cannot be pointed anywhere'));
 
     try {
         file_put_contents($env, $rewritten);
