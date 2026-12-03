@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "45eb5546db988890aca40a6bf1cff298",
+    "content-hash": "f0876a234f3c5cceb64b52f3efcd0ebc",
     "packages": [
         {
             "name": "barryvdh/laravel-ide-helper",
@@ -4507,16 +4507,16 @@
         },
         {
             "name": "pollora/framework",
-            "version": "v13.45.0",
+            "version": "v13.45.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Pollora/framework.git",
-                "reference": "64acf70d22f0ba76268b40420640e265a931d3ba"
+                "reference": "807f5a9dfba6639301ef73d4159affb00f687cd0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Pollora/framework/zipball/64acf70d22f0ba76268b40420640e265a931d3ba",
-                "reference": "64acf70d22f0ba76268b40420640e265a931d3ba",
+                "url": "https://api.github.com/repos/Pollora/framework/zipball/807f5a9dfba6639301ef73d4159affb00f687cd0",
+                "reference": "807f5a9dfba6639301ef73d4159affb00f687cd0",
                 "shasum": ""
             },
             "require": {
@@ -4643,8 +4643,8 @@
                 "issues": "https://github.com/Pollora/framework/issues",
                 "source": "https://github.com/Pollora/framework"
             },
-            "time": "2026-12-02T12:15:30+00:00",
-            "published-time": "2026-12-02T13:30:46+00:00"
+            "time": "2026-12-03T14:54:01+00:00",
+            "published-time": "2026-12-03T15:11:51+00:00"
         },
         {
             "name": "pollora/helper-overrider",
