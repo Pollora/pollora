@@ -201,6 +201,7 @@ function scaffoldTheme(string $name = 'default'): void
     echo "  \033[2m→ scaffolding the {$name} theme\033[0m\n";
 
     $result = run('php artisan pollora:make:theme '.escapeshellarg($name)
+        .' --repo-version='.escapeshellarg(latestThemeTag())
         .' --theme-author=Pollora --theme-description='.escapeshellarg('Install scenario theme')
         .' --theme-version=1.0.0 --no-interaction');
 
@@ -232,6 +233,47 @@ function installViaArtisan(array $credentials): void
 
     if ($result['code'] !== 0) {
         throw new RuntimeException("pollora:install failed: {$result['out']}");
+    }
+
+    generateThemeIfTagsWereRefused($result['out']);
+}
+
+/**
+ * The tag pollora:make:theme would install from pollora/theme-default, read over
+ * the git protocol: the command asks api.github.com, whose anonymous limit is per
+ * IP address, which CI runners share.
+ */
+function latestThemeTag(): string
+{
+    $result = run('php tests/install/latest-template-tag.php pollora/theme-default');
+
+    if ($result['code'] !== 0) {
+        throw new RuntimeException($result['out']);
+    }
+
+    return $result['out'];
+}
+
+/**
+ * pollora:install takes no template version. When, and only when, it was refused
+ * the list of tags, generate its theme afterwards with an explicit version. Any
+ * other missing theme is left for the checks to report.
+ */
+function generateThemeIfTagsWereRefused(string $installOutput): void
+{
+    if (is_file(base_path().'/themes/default/style.css')
+        || ! str_contains($installOutput, 'Unable to read the list of tags of pollora/theme-default ')) {
+        return;
+    }
+
+    $tag = latestThemeTag();
+    echo "  \033[33m→ the list of tags was refused: generating the default theme from tag {$tag}\033[0m\n";
+
+    $result = run('php artisan pollora:make:theme default --repository=pollora/theme-default'
+        .' --repo-version='.escapeshellarg($tag).' --activate --no-interaction');
+
+    if ($result['code'] !== 0) {
+        throw new RuntimeException("pollora:make:theme failed: {$result['out']}");
     }
 }
 

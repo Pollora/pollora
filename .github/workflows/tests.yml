@@ -94,9 +94,11 @@ jobs:
       - name: Generate application key
         run: ddev exec php artisan key:generate --no-interaction
 
+      # Through the script, which still gives the site its theme when GitHub's API
+      # refuses pollora:install the list of tags
       - name: Install WordPress
         run: |
-          ddev exec php artisan pollora:install --install \
+          ddev exec bash .github/scripts/install-wordpress.sh --install \
             --title="Pollora" \
             --description="Pollora CI" \
             --admin-user=admin \
