@@ -92,9 +92,9 @@ function removeThemes(): void
     echo "  \033[2m→ moving themes/ aside\033[0m\n";
 
     throw_if(is_dir($holding), new RuntimeException(
-            "{$holding} already exists: a previous run did not restore themes/. "
-            .'Move its contents back into themes/ before running this again.'
-        ));
+        "{$holding} already exists: a previous run did not restore themes/. "
+        .'Move its contents back into themes/ before running this again.'
+    ));
 
     run('mkdir -p '.escapeshellarg($holding));
 
