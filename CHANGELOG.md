@@ -11,6 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 - A new project installs `pollora/framework` **v13.45.1**, which the lock now pins (it pinned v13.45.0). What changed is in the [framework's release notes](https://github.com/Pollora/framework/releases/tag/v13.45.1)
+- Requires `pollora/framework` ^13.45.1. The constraint had stayed at ^13.44.2, although the v13.45.0 entry announced ^13.45.0.
 
 ## [v13.45.0](https://github.com/Pollora/pollora/compare/v13.44.5...v13.45.0) - 2026-12-02
 
