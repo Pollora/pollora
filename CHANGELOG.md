@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased](https://github.com/Pollora/pollora/compare/v13.45.2...main)
 
+### Changed
+- `tests/TestCase.php` uses `Pollora\Testing\IsolatesWordPressHooks`, so the WordPress hooks of one feature test no longer reach the next one ([framework#741](https://github.com/Pollora/framework/issues/741)), and `tests/Feature/WordPressHookIsolationTest.php` checks it. A hook added by a file first included during a test is removed with the test. An existing project adds the `use` line to its own `tests/TestCase.php`
+- Requires `pollora/framework` ^13.45.2, the first release with the trait
+
 ## [v13.45.2](https://github.com/Pollora/pollora/compare/v13.45.1...v13.45.2) - 2026-12-04
 
 ### Changed
