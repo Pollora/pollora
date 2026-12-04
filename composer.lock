@@ -4507,16 +4507,16 @@
         },
         {
             "name": "pollora/framework",
-            "version": "v13.45.1",
+            "version": "v13.45.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Pollora/framework.git",
-                "reference": "807f5a9dfba6639301ef73d4159affb00f687cd0"
+                "reference": "c235bc390623ec35fc6fda17eaa33423abedde75"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Pollora/framework/zipball/807f5a9dfba6639301ef73d4159affb00f687cd0",
-                "reference": "807f5a9dfba6639301ef73d4159affb00f687cd0",
+                "url": "https://api.github.com/repos/Pollora/framework/zipball/c235bc390623ec35fc6fda17eaa33423abedde75",
+                "reference": "c235bc390623ec35fc6fda17eaa33423abedde75",
                 "shasum": ""
             },
             "require": {
@@ -4643,8 +4643,8 @@
                 "issues": "https://github.com/Pollora/framework/issues",
                 "source": "https://github.com/Pollora/framework"
             },
-            "time": "2026-12-03T14:54:01+00:00",
-            "published-time": "2026-12-03T15:11:51+00:00"
+            "time": "2026-12-04T15:14:01+00:00",
+            "published-time": "2026-12-04T15:14:34+00:00"
         },
         {
             "name": "pollora/helper-overrider",
