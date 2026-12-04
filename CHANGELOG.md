@@ -12,6 +12,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 - A new project installs `pollora/framework` **v13.45.2**, which the lock now pins (it pinned v13.45.1). What changed is in the [framework's release notes](https://github.com/Pollora/framework/releases/tag/v13.45.2)
 
+### Security
+- The lock takes `pollora/framework` v13.45.2 and `pollora/media` v0.10.2, two security releases: see the advisories of [the framework](https://github.com/Pollora/framework/security/advisories) and [of media](https://github.com/Pollora/media/security/advisories/GHSA-c4r7-g382-8cq2). An existing project updates with `composer update pollora/framework pollora/media --with-all-dependencies`. If a shared cache stands in front of it, read the framework's release notes: what it may store changes, and it is to be purged after the upgrade
+
 ## [v13.45.1](https://github.com/Pollora/pollora/compare/v13.45.0...v13.45.1) - 2026-12-03
 
 ### Changed
