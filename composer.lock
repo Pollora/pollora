@@ -4507,16 +4507,16 @@
         },
         {
             "name": "pollora/framework",
-            "version": "v13.45.1",
+            "version": "v13.45.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Pollora/framework.git",
-                "reference": "807f5a9dfba6639301ef73d4159affb00f687cd0"
+                "reference": "c235bc390623ec35fc6fda17eaa33423abedde75"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Pollora/framework/zipball/807f5a9dfba6639301ef73d4159affb00f687cd0",
-                "reference": "807f5a9dfba6639301ef73d4159affb00f687cd0",
+                "url": "https://api.github.com/repos/Pollora/framework/zipball/c235bc390623ec35fc6fda17eaa33423abedde75",
+                "reference": "c235bc390623ec35fc6fda17eaa33423abedde75",
                 "shasum": ""
             },
             "require": {
@@ -4643,8 +4643,8 @@
                 "issues": "https://github.com/Pollora/framework/issues",
                 "source": "https://github.com/Pollora/framework"
             },
-            "time": "2026-12-03T14:54:01+00:00",
-            "published-time": "2026-12-03T15:11:51+00:00"
+            "time": "2026-12-04T15:14:01+00:00",
+            "published-time": "2026-12-04T15:14:34+00:00"
         },
         {
             "name": "pollora/helper-overrider",
@@ -4822,16 +4822,16 @@
         },
         {
             "name": "pollora/media",
-            "version": "v0.10.1",
+            "version": "v0.10.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Pollora/media.git",
-                "reference": "bb3f4b7725c9fdc83e903b7ecfb6679aab3b15cf"
+                "reference": "a5eee9b34b1a928d32dc295b59836704db92adf8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Pollora/media/zipball/bb3f4b7725c9fdc83e903b7ecfb6679aab3b15cf",
-                "reference": "bb3f4b7725c9fdc83e903b7ecfb6679aab3b15cf",
+                "url": "https://api.github.com/repos/Pollora/media/zipball/a5eee9b34b1a928d32dc295b59836704db92adf8",
+                "reference": "a5eee9b34b1a928d32dc295b59836704db92adf8",
                 "shasum": ""
             },
             "require": {
@@ -4841,14 +4841,14 @@
                 "psr/log": "^3.0"
             },
             "require-dev": {
-                "antecedent/patchwork": "dev-master#d588654e5c1304810b038db2b5c98d39b6f76c61 as 2.2.6",
+                "antecedent/patchwork": "^2.2.6",
                 "brain/monkey": "^2.7",
                 "laravel/pint": "^1.22.1",
                 "mockery/mockery": "^1.6.12",
                 "pestphp/pest": "^3.8.2",
                 "php-stubs/wp-cli-stubs": "dev-master",
                 "phpstan/phpstan": "^2.1.16",
-                "pollora/harness": "^0.1.41",
+                "pollora/harness": "^0.1.43",
                 "szepeviktor/phpstan-wordpress": "^2.0"
             },
             "suggest": {
@@ -4884,8 +4884,8 @@
                 "issues": "https://github.com/Pollora/media/issues",
                 "source": "https://github.com/Pollora/media"
             },
-            "time": "2026-12-02T09:53:09+00:00",
-            "published-time": "2026-12-02T09:53:37+00:00"
+            "time": "2026-12-04T13:18:46+00:00",
+            "published-time": "2026-12-04T13:44:27+00:00"
         },
         {
             "name": "pollora/meta",
