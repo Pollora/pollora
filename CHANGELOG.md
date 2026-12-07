@@ -5,11 +5,14 @@ All notable changes to the Pollora skeleton will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased](https://github.com/Pollora/pollora/compare/v13.45.2...main)
+## [Unreleased](https://github.com/Pollora/pollora/compare/v13.45.3...main)
+
+## [v13.45.3](https://github.com/Pollora/pollora/compare/v13.45.2...v13.45.3) - 2026-12-07
 
 ### Changed
 - `tests/TestCase.php` uses `Pollora\Testing\IsolatesWordPressHooks`, so the WordPress hooks of one feature test no longer reach the next one ([framework#741](https://github.com/Pollora/framework/issues/741)), and `tests/Feature/WordPressHookIsolationTest.php` checks it. A hook added by a file first included during a test is removed with the test. An existing project adds the `use` line to its own `tests/TestCase.php`
 - Requires `pollora/framework` ^13.45.2, the first release with the trait
+- A new project installs `pollora/framework` **v13.45.3**, which the lock now pins (it pinned v13.45.2). What changed is in the [framework's release notes](https://github.com/Pollora/framework/releases/tag/v13.45.3)
 
 ## [v13.45.2](https://github.com/Pollora/pollora/compare/v13.45.1...v13.45.2) - 2026-12-04
 
