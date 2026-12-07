@@ -347,74 +347,6 @@
             "published-time": "2026-09-06T14:15:00+00:00"
         },
         {
-            "name": "coduo/php-humanizer",
-            "version": "5.0.3",
-            "source": {
-                "type": "git",
-                "url": "https://github.com/coduo/php-humanizer.git",
-                "reference": "b38f769ec45ae708ca76ded6b2ddea2e5938fdfb"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://api.github.com/repos/coduo/php-humanizer/zipball/b38f769ec45ae708ca76ded6b2ddea2e5938fdfb",
-                "reference": "b38f769ec45ae708ca76ded6b2ddea2e5938fdfb",
-                "shasum": ""
-            },
-            "require": {
-                "php": "~8.3 || ~8.4 || ~8.5",
-                "symfony/translation": "~5.4 || ~6.4 || ~7 || ~8"
-            },
-            "require-dev": {
-                "aeon-php/calendar": "^1.0",
-                "thunderer/shortcode": "^0.7"
-            },
-            "suggest": {
-                "ext-intl": "Required if you are going to use humanizer with locales different than en_EN"
-            },
-            "type": "library",
-            "autoload": {
-                "psr-4": {
-                    "": "src/"
-                }
-            },
-            "notification-url": "https://packagist.org/downloads/",
-            "license": [
-                "MIT"
-            ],
-            "authors": [
-                {
-                    "name": "Michał Dąbrowski",
-                    "email": "dabrowski@brillante.pl"
-                },
-                {
-                    "name": "Norbert Orzechowicz",
-                    "email": "norbert@orzechowicz.pl"
-                }
-            ],
-            "description": "Humanize values that are readable only for developers",
-            "keywords": [
-                "humanize",
-                "humanizer",
-                "php"
-            ],
-            "support": {
-                "issues": "https://github.com/coduo/php-humanizer/issues",
-                "source": "https://github.com/coduo/php-humanizer/tree/5.0.3"
-            },
-            "funding": [
-                {
-                    "url": "https://flow-php.com/sponsor",
-                    "type": "custom"
-                },
-                {
-                    "url": "https://github.com/norberttech",
-                    "type": "github"
-                }
-            ],
-            "time": "2025-12-11T20:13:52+00:00",
-            "published-time": "2025-12-11T21:35:07+00:00"
-        },
-        {
             "name": "composer/class-map-generator",
             "version": "1.9.0",
             "source": {
@@ -4507,20 +4439,19 @@
         },
         {
             "name": "pollora/framework",
-            "version": "v13.45.2",
+            "version": "v13.45.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Pollora/framework.git",
-                "reference": "c235bc390623ec35fc6fda17eaa33423abedde75"
+                "reference": "17552bd671215dc8b29ce0c773f74210d37168b0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Pollora/framework/zipball/c235bc390623ec35fc6fda17eaa33423abedde75",
-                "reference": "c235bc390623ec35fc6fda17eaa33423abedde75",
+                "url": "https://api.github.com/repos/Pollora/framework/zipball/17552bd671215dc8b29ce0c773f74210d37168b0",
+                "reference": "17552bd671215dc8b29ce0c773f74210d37168b0",
                 "shasum": ""
             },
             "require": {
-                "coduo/php-humanizer": "5.0.3",
                 "cweagans/composer-patches": "^2.0",
                 "illuminate/auth": "^13.45",
                 "illuminate/config": "^13.45",
@@ -4541,17 +4472,17 @@
                 "pollora/discovery": "^0.1 || ^0.2 || ^0.3 || ^1.0",
                 "pollora/entity": "^2.0",
                 "pollora/helper-overrider": "^1.2",
-                "pollora/hook": "^2.0.2",
+                "pollora/hook": "^2.0.3",
                 "pollora/i18n": "^0.1.1",
                 "pollora/media": "^0.8 || ^0.9 || ^0.10",
                 "pollora/meta": "^0.1",
-                "pollora/object-cache": "^0.3.1",
+                "pollora/object-cache": "^0.3.3",
                 "pollora/option": "^1.1",
                 "pollora/query": "^3.1.1",
                 "pollora/roles": "^0.2",
                 "pollora/schedule": "^1.0",
                 "pollora/wp-cli": "^0.1 || ^0.2 || ^1.0",
-                "pollora/wp-rest": "^2.0.3",
+                "pollora/wp-rest": "^2.0.4",
                 "roots/bedrock-autoloader": "^1.1",
                 "spatie/php-structure-discoverer": "^2.4",
                 "symfony/process": "^7.4 || ^8.0",
@@ -4566,14 +4497,14 @@
                 "mockery/mockery": "^1.6.15",
                 "orchestra/testbench": "^11.3.0",
                 "pestphp/pest": "^v3.8.2",
-                "pestphp/pest-plugin-type-coverage": "^3.6",
+                "pestphp/pest-plugin-type-coverage": "^3.6.1",
                 "php-stubs/wordpress-stubs": "^7.1",
-                "phpstan/phpstan": "^2.1 <2.3.6",
-                "pollora/harness": "^0.1.41",
+                "phpstan/phpstan": "^2.4",
+                "pollora/harness": "^0.1.44",
                 "symfony/var-dumper": "^7.4 || ^8.0",
                 "symplify/vendor-patches": "^12.1",
                 "szepeviktor/phpstan-wordpress": "*",
-                "wp-cli/wp-cli": "^2.12"
+                "wp-cli/wp-cli": "^3.0"
             },
             "suggest": {
                 "ext-redis": "phpredis, the Redis client the persistent object cache needs",
@@ -4643,8 +4574,8 @@
                 "issues": "https://github.com/Pollora/framework/issues",
                 "source": "https://github.com/Pollora/framework"
             },
-            "time": "2026-12-04T15:14:01+00:00",
-            "published-time": "2026-12-04T15:14:34+00:00"
+            "time": "2026-12-07T08:50:37+00:00",
+            "published-time": "2026-12-07T08:51:05+00:00"
         },
         {
             "name": "pollora/helper-overrider",
