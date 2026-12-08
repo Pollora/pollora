@@ -32,5 +32,8 @@ jobs:
       - name: Test the check
         run: bash .github/scripts/tests/check-upstream.test.sh
 
+      - name: Test the framework bump
+        run: bash .github/scripts/tests/bump-framework.test.sh
+
       - name: Compare composer.lock with the latest releases
         run: bash .github/scripts/check-upstream.sh
