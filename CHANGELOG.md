@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased](https://github.com/Pollora/pollora/compare/v13.45.4...main)
 
+### Changed
+
+- The lock pins **Laravel 13.46.0** (it pinned 13.45.0). An existing project gets it with `composer update laravel/framework --with-dependencies`.
+
 ## [v13.45.4](https://github.com/Pollora/pollora/compare/v13.45.3...v13.45.4) - 2026-12-08
 
 ### Changed
