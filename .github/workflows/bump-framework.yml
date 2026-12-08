@@ -40,6 +40,8 @@ jobs:
 
       - name: Move the lock
         id: bump
+        # bash sets pipefail: without it, tee hides a failure of the script.
+        shell: bash
         run: .github/scripts/bump-framework.sh | tee -a "$GITHUB_OUTPUT"
 
       # Said once per release, in an issue: the schedule runs every hour.
