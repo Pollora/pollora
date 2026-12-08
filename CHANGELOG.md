@@ -5,7 +5,13 @@ All notable changes to the Pollora skeleton will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased](https://github.com/Pollora/pollora/compare/v13.45.3...main)
+## [Unreleased](https://github.com/Pollora/pollora/compare/v13.45.4...main)
+
+## [v13.45.4](https://github.com/Pollora/pollora/compare/v13.45.3...v13.45.4) - 2026-12-08
+
+### Changed
+- A new project installs `pollora/framework` **v13.45.4**, which the lock now pins (it pinned v13.45.3). What changed is in the [framework's release notes](https://github.com/Pollora/framework/releases/tag/v13.45.4)
+- The lock also moves `pollora/roles` to v0.2.4, which the framework now requires, and `pollora/schedule` to v1.1.2, with three fixes around the choice of the scheduler driver
 
 ## [v13.45.3](https://github.com/Pollora/pollora/compare/v13.45.2...v13.45.3) - 2026-12-07
 

@@ -4439,16 +4439,16 @@
         },
         {
             "name": "pollora/framework",
-            "version": "v13.45.3",
+            "version": "v13.45.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Pollora/framework.git",
-                "reference": "17552bd671215dc8b29ce0c773f74210d37168b0"
+                "reference": "63532b9120f2031bbf0f49b93af680ad6e1b39e0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Pollora/framework/zipball/17552bd671215dc8b29ce0c773f74210d37168b0",
-                "reference": "17552bd671215dc8b29ce0c773f74210d37168b0",
+                "url": "https://api.github.com/repos/Pollora/framework/zipball/63532b9120f2031bbf0f49b93af680ad6e1b39e0",
+                "reference": "63532b9120f2031bbf0f49b93af680ad6e1b39e0",
                 "shasum": ""
             },
             "require": {
@@ -4479,8 +4479,8 @@
                 "pollora/object-cache": "^0.3.3",
                 "pollora/option": "^1.1",
                 "pollora/query": "^3.1.1",
-                "pollora/roles": "^0.2",
-                "pollora/schedule": "^1.0",
+                "pollora/roles": "^0.2.4",
+                "pollora/schedule": "^1.1",
                 "pollora/wp-cli": "^0.1 || ^0.2 || ^1.0",
                 "pollora/wp-rest": "^2.0.4",
                 "roots/bedrock-autoloader": "^1.1",
@@ -4500,7 +4500,7 @@
                 "pestphp/pest-plugin-type-coverage": "^3.6.1",
                 "php-stubs/wordpress-stubs": "^7.1",
                 "phpstan/phpstan": "^2.4",
-                "pollora/harness": "^0.1.44",
+                "pollora/harness": "^0.1.46",
                 "symfony/var-dumper": "^7.4 || ^8.0",
                 "symplify/vendor-patches": "^12.1",
                 "szepeviktor/phpstan-wordpress": "*",
@@ -4574,8 +4574,8 @@
                 "issues": "https://github.com/Pollora/framework/issues",
                 "source": "https://github.com/Pollora/framework"
             },
-            "time": "2026-12-07T08:50:37+00:00",
-            "published-time": "2026-12-07T08:51:05+00:00"
+            "time": "2026-12-08T09:14:45+00:00",
+            "published-time": "2026-12-08T09:15:12+00:00"
         },
         {
             "name": "pollora/helper-overrider",
@@ -5054,16 +5054,16 @@
         },
         {
             "name": "pollora/roles",
-            "version": "v0.2.3",
+            "version": "v0.2.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Pollora/roles.git",
-                "reference": "44b618a3729e71ac983b9be1cca2c2ad23c18714"
+                "reference": "1186989692cd3a754b8ee5b9be4379054eecc0b6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Pollora/roles/zipball/44b618a3729e71ac983b9be1cca2c2ad23c18714",
-                "reference": "44b618a3729e71ac983b9be1cca2c2ad23c18714",
+                "url": "https://api.github.com/repos/Pollora/roles/zipball/1186989692cd3a754b8ee5b9be4379054eecc0b6",
+                "reference": "1186989692cd3a754b8ee5b9be4379054eecc0b6",
                 "shasum": ""
             },
             "require": {
@@ -5073,13 +5073,13 @@
                 "psr/log": "^3.0"
             },
             "require-dev": {
-                "antecedent/patchwork": "^2.2",
+                "antecedent/patchwork": "^2.2.6",
                 "brain/monkey": "^2.7",
                 "laravel/pint": "^1.22.1",
                 "mockery/mockery": "^1.6.12",
                 "pestphp/pest": "^3.8.2",
                 "phpstan/phpstan": "^2.1.16",
-                "pollora/harness": "^0.1.35",
+                "pollora/harness": "^0.1.45",
                 "szepeviktor/phpstan-wordpress": "^2.0"
             },
             "type": "library",
@@ -5110,21 +5110,21 @@
                 "issues": "https://github.com/Pollora/roles/issues",
                 "source": "https://github.com/Pollora/roles"
             },
-            "time": "2026-11-26T10:09:02+00:00",
-            "published-time": "2026-11-26T10:16:08+00:00"
+            "time": "2026-12-07T14:50:11+00:00",
+            "published-time": "2026-12-07T14:56:30+00:00"
         },
         {
             "name": "pollora/schedule",
-            "version": "v1.0.4",
+            "version": "v1.1.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Pollora/schedule.git",
-                "reference": "031ab3053550920266ed0b4487499b39b562e366"
+                "reference": "e0227317a7551abbb1d57e35fb91653ac539279e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Pollora/schedule/zipball/031ab3053550920266ed0b4487499b39b562e366",
-                "reference": "031ab3053550920266ed0b4487499b39b562e366",
+                "url": "https://api.github.com/repos/Pollora/schedule/zipball/e0227317a7551abbb1d57e35fb91653ac539279e",
+                "reference": "e0227317a7551abbb1d57e35fb91653ac539279e",
                 "shasum": ""
             },
             "require": {
@@ -5135,17 +5135,24 @@
                 "psr/log": "^3.0"
             },
             "require-dev": {
-                "antecedent/patchwork": "^2.2",
+                "antecedent/patchwork": "^2.2.6",
                 "brain/monkey": "^2.7",
                 "illuminate/support": "^13.0",
                 "laravel/pint": "^1.22.1",
                 "mockery/mockery": "^1.6.12",
                 "pestphp/pest": "^3.8.2",
                 "phpstan/phpstan": "^2.1.16",
-                "pollora/harness": "^0.1.35",
+                "pollora/harness": "^0.1.47",
                 "szepeviktor/phpstan-wordpress": "^2.0"
             },
             "type": "library",
+            "extra": {
+                "pollora-qa": {
+                    "api-check-require": {
+                        "wp-cli/cron-command": "^2.3"
+                    }
+                }
+            },
             "autoload": {
                 "psr-4": {
                     "Pollora\\Schedule\\": "src/"
@@ -5174,8 +5181,8 @@
                 "issues": "https://github.com/Pollora/schedule/issues",
                 "source": "https://github.com/Pollora/schedule"
             },
-            "time": "2026-11-26T09:54:52+00:00",
-            "published-time": "2026-11-26T10:02:51+00:00"
+            "time": "2026-12-07T16:57:39+00:00",
+            "published-time": "2026-12-08T07:57:22+00:00"
         },
         {
             "name": "pollora/wordpress-args",
