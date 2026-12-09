@@ -36,17 +36,19 @@ expect() { # name status pattern
     fi
 }
 
-lock 7.2 v13.10.0 v13.44.2
-expect "everything current passes" 0 "ok    WordPress 7.2"
+lock 7.2.0 v13.10.0 v13.44.2
+expect "the first release of a branch, 7.2 at wordpress.org and 7.2.0 in the lock, passes" 0 "ok    WordPress 7.2.0"
+
+expect "everything current passes" 0 "ok    WordPress 7.2.0"
 expect "a new major is only a warning" 0 "laravel/framework 14.0.0 is out"
 
 lock 7.1.5 v13.10.0 v13.44.2
 expect "an older WordPress fails" 1 "WordPress is locked at 7.1.5"
 
-lock 7.2 v13.9.0 v13.44.2
+lock 7.2.0 v13.9.0 v13.44.2
 expect "an older Laravel fails, compared as versions" 1 "latest stable release is 13.10.0"
 
-lock 7.2 v13.10.0 v13.44.1
+lock 7.2.0 v13.10.0 v13.44.1
 expect "an older framework fails" 1 "pollora/framework is locked at 13.44.1"
 
 exception() { echo "[{\"package\":\"wordpress\",\"branch\":\"7.1\",\"until\":\"$1\",\"reason\":\"$2\"}]" > "$dir/exceptions.json"; }
@@ -64,7 +66,7 @@ exception 2026-12-15 "7.2 breaks the editor"
 expect "an exception never hides a missing patch" 1 "WordPress is locked at 7.1.4"
 rm "$dir/exceptions.json"
 
-lock 7.2 v13.10.0 v13.44.2
+lock 7.2.0 v13.10.0 v13.44.2
 WP="file://$dir/missing.json" expect "an unreachable source fails" 2 "cannot read"
 echo '{}' > "$dir/empty.json"
 WP="file://$dir/empty.json" expect "an empty answer fails" 2 "unreadable answer"

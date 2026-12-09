@@ -73,11 +73,15 @@ if [ -f "$exceptions" ]; then
     jq -e 'type == "array"' "$exceptions" >/dev/null || fatal "$exceptions is not a JSON list"
 fi
 
-# WordPress
+# WordPress. wordpress.org names the first release of a branch "7.2", Composer
+# (the lock) names it "7.2.0": both sides are written MAJOR.MINOR.PATCH.
+semver() {
+    awk -F. '{ if (NF == 2) print $0 ".0"; else print $0 }'
+}
 body=$(fetch "$wordpress_url")
-latest=$(echo "$body" | jq -r '[.offers[] | select(.response == "upgrade") | .version][0] // empty') || fatal "unreadable answer from $wordpress_url"
+latest=$(echo "$body" | jq -r '[.offers[] | select(.response == "upgrade") | .version][0] // empty' | semver) || fatal "unreadable answer from $wordpress_url"
 [ -n "$latest" ] || fatal "no latest version in the answer from $wordpress_url"
-versions=$(echo "$body" | jq -r '.offers[].version')
+versions=$(echo "$body" | jq -r '.offers[].version' | semver)
 compare WordPress wordpress "$(locked johnpbloch/wordpress-core)" "$latest" "$versions"
 
 # Laravel and the framework: latest stable release of the locked major, and a
