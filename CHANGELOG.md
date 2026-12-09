@@ -5,7 +5,13 @@ All notable changes to the Pollora skeleton will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased](https://github.com/Pollora/pollora/compare/v13.45.5...main)
+## [Unreleased](https://github.com/Pollora/pollora/compare/v13.46.0...main)
+
+## [v13.46.0](https://github.com/Pollora/pollora/compare/v13.45.5...v13.46.0) - 2026-12-09
+
+### Changed
+- A new project installs `pollora/framework` **v13.46.0**, which the lock now pins (it pinned v13.45.5). What changed is in the [framework's release notes](https://github.com/Pollora/framework/releases/tag/v13.46.0)
+- The lock also moves ``  → 
 
 ## [v13.45.5](https://github.com/Pollora/pollora/compare/v13.45.4...v13.45.5) - 2026-12-09
 

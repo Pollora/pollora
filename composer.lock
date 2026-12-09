@@ -4441,26 +4441,26 @@
         },
         {
             "name": "pollora/framework",
-            "version": "v13.45.5",
+            "version": "v13.46.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Pollora/framework.git",
-                "reference": "17997fb41690e6fe1e3b20e0969a428ac7d67637"
+                "reference": "6a21d23460d5720b9e38df95f147e8ed4a08e5d7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Pollora/framework/zipball/17997fb41690e6fe1e3b20e0969a428ac7d67637",
-                "reference": "17997fb41690e6fe1e3b20e0969a428ac7d67637",
+                "url": "https://api.github.com/repos/Pollora/framework/zipball/6a21d23460d5720b9e38df95f147e8ed4a08e5d7",
+                "reference": "6a21d23460d5720b9e38df95f147e8ed4a08e5d7",
                 "shasum": ""
             },
             "require": {
                 "cweagans/composer-patches": "^2.0",
-                "illuminate/auth": "^13.45",
-                "illuminate/config": "^13.45",
-                "illuminate/console": "^13.45",
-                "illuminate/database": "^13.45",
-                "illuminate/routing": "^13.45",
-                "illuminate/support": "^13.45",
+                "illuminate/auth": "^13.46",
+                "illuminate/config": "^13.46",
+                "illuminate/console": "^13.46",
+                "illuminate/database": "^13.46",
+                "illuminate/routing": "^13.46",
+                "illuminate/support": "^13.46",
                 "laravel/prompts": "^0.3.28",
                 "log1x/sage-directives": "^2.0",
                 "nwidart/laravel-modules": "^13.4",
@@ -4581,8 +4581,8 @@
                 "issues": "https://github.com/Pollora/framework/issues",
                 "source": "https://github.com/Pollora/framework"
             },
-            "time": "2026-12-09T10:59:43+00:00",
-            "published-time": "2026-12-09T11:00:02+00:00"
+            "time": "2026-12-09T20:53:04+00:00",
+            "published-time": "2026-12-09T21:04:21+00:00"
         },
         {
             "name": "pollora/helper-overrider",
