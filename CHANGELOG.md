@@ -5,7 +5,17 @@ All notable changes to the Pollora skeleton will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased](https://github.com/Pollora/pollora/compare/v13.45.4...main)
+## [Unreleased](https://github.com/Pollora/pollora/compare/v13.45.5...main)
+
+## [v13.45.5](https://github.com/Pollora/pollora/compare/v13.45.4...v13.45.5) - 2026-12-09
+
+### Changed
+- A new project installs `pollora/framework` **v13.45.5**, which the lock now pins (it pinned v13.45.4). What changed is in the [framework's release notes](https://github.com/Pollora/framework/releases/tag/v13.45.5)
+- The lock also moves `pollora/colt` 11.1.0 → v11.1.1
+- The lock pins **WordPress 7.2.0** (it pinned 7.1.5) and **Laravel 13.46.0** (it pinned 13.45.0)
+- `patches.lock.json` pins the patch URLs of framework v13.45.5, so a new project gets the core `__()` patch that applies to WordPress 7.2 (the lock used to pin the previous core and stubs patches)
+
+To update an existing project: `composer update pollora/framework johnpbloch/wordpress laravel/framework --with-dependencies`. Its `post-update-cmd` regenerates `patches.lock.json` and re-applies the patches.
 
 ## [v13.45.4](https://github.com/Pollora/pollora/compare/v13.45.3...v13.45.4) - 2026-12-08
 

@@ -1129,22 +1129,22 @@
         },
         {
             "name": "guzzlehttp/guzzle",
-            "version": "8.6.2",
+            "version": "8.6.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/guzzle.git",
-                "reference": "d55f64afcb060d98a911f6c078e87059092f2aea"
+                "reference": "f2ac974d8335478af49fe4a1dc201e5a338b990d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/d55f64afcb060d98a911f6c078e87059092f2aea",
-                "reference": "d55f64afcb060d98a911f6c078e87059092f2aea",
+                "url": "https://api.github.com/repos/guzzle/guzzle/zipball/f2ac974d8335478af49fe4a1dc201e5a338b990d",
+                "reference": "f2ac974d8335478af49fe4a1dc201e5a338b990d",
                 "shasum": ""
             },
             "require": {
                 "ext-json": "*",
                 "guzzlehttp/promises": "^3.2",
-                "guzzlehttp/psr7": "^3.6",
+                "guzzlehttp/psr7": "^3.6.1",
                 "php": "^7.4 || ^8.0",
                 "psr/http-client": "^1.0",
                 "psr/http-factory": "^1.0",
@@ -1236,7 +1236,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/guzzle/issues",
-                "source": "https://github.com/guzzle/guzzle/tree/8.6.2"
+                "source": "https://github.com/guzzle/guzzle/tree/8.6.4"
             },
             "funding": [
                 {
@@ -1252,8 +1252,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-01T23:28:28+00:00",
-            "published-time": "2026-12-01T23:29:44+00:00"
+            "time": "2026-12-07T03:06:47+00:00",
+            "published-time": "2026-12-07T03:08:14+00:00"
         },
         {
             "name": "guzzlehttp/promises",
@@ -1342,16 +1342,16 @@
         },
         {
             "name": "guzzlehttp/psr7",
-            "version": "3.6.0",
+            "version": "3.6.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/guzzle/psr7.git",
-                "reference": "1fa0f8319c046b7dec80030460254283d851388e"
+                "reference": "6f23394b2526b93712bd77d2036243304c90beaa"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/guzzle/psr7/zipball/1fa0f8319c046b7dec80030460254283d851388e",
-                "reference": "1fa0f8319c046b7dec80030460254283d851388e",
+                "url": "https://api.github.com/repos/guzzle/psr7/zipball/6f23394b2526b93712bd77d2036243304c90beaa",
+                "reference": "6f23394b2526b93712bd77d2036243304c90beaa",
                 "shasum": ""
             },
             "require": {
@@ -1443,7 +1443,7 @@
             ],
             "support": {
                 "issues": "https://github.com/guzzle/psr7/issues",
-                "source": "https://github.com/guzzle/psr7/tree/3.6.0"
+                "source": "https://github.com/guzzle/psr7/tree/3.6.1"
             },
             "funding": [
                 {
@@ -1459,8 +1459,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-22T00:00:35+00:00",
-            "published-time": "2026-11-22T00:01:04+00:00"
+            "time": "2026-12-06T00:13:29+00:00",
+            "published-time": "2026-12-06T00:14:35+00:00"
         },
         {
             "name": "guzzlehttp/uri-template",
@@ -1986,20 +1986,20 @@
         },
         {
             "name": "johnpbloch/wordpress",
-            "version": "7.1.5",
+            "version": "7.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/johnpbloch/wordpress.git",
-                "reference": "d732c0a26efaf0d99f9e2cff633113c35fb535f5"
+                "reference": "9a6410a9e5762f97cfcd8d0f4f2f76f6c41e089e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/johnpbloch/wordpress/zipball/d732c0a26efaf0d99f9e2cff633113c35fb535f5",
-                "reference": "d732c0a26efaf0d99f9e2cff633113c35fb535f5",
+                "url": "https://api.github.com/repos/johnpbloch/wordpress/zipball/9a6410a9e5762f97cfcd8d0f4f2f76f6c41e089e",
+                "reference": "9a6410a9e5762f97cfcd8d0f4f2f76f6c41e089e",
                 "shasum": ""
             },
             "require": {
-                "johnpbloch/wordpress-core": "7.1.5",
+                "johnpbloch/wordpress-core": "7.2.0",
                 "johnpbloch/wordpress-core-installer": "^1.0 || ^2.0",
                 "php": ">=7.0.0"
             },
@@ -2028,21 +2028,21 @@
                 "issues": "https://core.trac.wordpress.org/",
                 "source": "https://core.trac.wordpress.org/browser"
             },
-            "time": "2026-11-18T18:01:50+00:00",
-            "published-time": "2026-11-18T18:02:00+00:00"
+            "time": "2026-12-08T23:41:52+00:00",
+            "published-time": "2026-12-08T23:42:01+00:00"
         },
         {
             "name": "johnpbloch/wordpress-core",
-            "version": "7.1.5",
+            "version": "7.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/johnpbloch/wordpress-core.git",
-                "reference": "153623a271706b442dfc66e2159820e834737c0d"
+                "reference": "83338cbb5e64ddc692824805ae2099bf5ed19314"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/johnpbloch/wordpress-core/zipball/153623a271706b442dfc66e2159820e834737c0d",
-                "reference": "153623a271706b442dfc66e2159820e834737c0d",
+                "url": "https://api.github.com/repos/johnpbloch/wordpress-core/zipball/83338cbb5e64ddc692824805ae2099bf5ed19314",
+                "reference": "83338cbb5e64ddc692824805ae2099bf5ed19314",
                 "shasum": ""
             },
             "require": {
@@ -2050,7 +2050,7 @@
                 "php": ">=7.4"
             },
             "provide": {
-                "wordpress/core-implementation": "7.1.5"
+                "wordpress/core-implementation": "7.2.0"
             },
             "type": "wordpress-core",
             "notification-url": "https://packagist.org/downloads/",
@@ -2077,8 +2077,8 @@
                 "source": "https://core.trac.wordpress.org/browser",
                 "wiki": "https://codex.wordpress.org/"
             },
-            "time": "2026-11-18T18:01:43+00:00",
-            "published-time": "2026-11-18T18:01:59+00:00"
+            "time": "2026-12-08T23:41:45+00:00",
+            "published-time": "2026-12-08T23:41:58+00:00"
         },
         {
             "name": "johnpbloch/wordpress-core-installer",
@@ -2132,20 +2132,21 @@
                 "issues": "https://github.com/johnpbloch/wordpress-core-installer/issues",
                 "source": "https://github.com/johnpbloch/wordpress-core-installer/tree/master"
             },
-            "time": "2020-04-16T21:44:57+00:00"
+            "time": "2020-04-16T21:44:57+00:00",
+            "published-time": "2020-04-16T21:45:54+00:00"
         },
         {
             "name": "laravel/framework",
-            "version": "v13.45.0",
+            "version": "v13.46.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/laravel/framework.git",
-                "reference": "d511e1f6376ba37d2de4bd30cefc4acbd1b800ea"
+                "reference": "7129f8a374a0fa604800440050edb827a3d9113e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/laravel/framework/zipball/d511e1f6376ba37d2de4bd30cefc4acbd1b800ea",
-                "reference": "d511e1f6376ba37d2de4bd30cefc4acbd1b800ea",
+                "url": "https://api.github.com/repos/laravel/framework/zipball/7129f8a374a0fa604800440050edb827a3d9113e",
+                "reference": "7129f8a374a0fa604800440050edb827a3d9113e",
                 "shasum": ""
             },
             "require": {
@@ -2365,21 +2366,21 @@
                 "issues": "https://github.com/laravel/framework/issues",
                 "source": "https://github.com/laravel/framework"
             },
-            "time": "2026-12-01T17:10:21+00:00",
-            "published-time": "2026-12-01T17:10:33+00:00"
+            "time": "2026-12-08T15:33:02+00:00",
+            "published-time": "2026-12-08T15:33:14+00:00"
         },
         {
             "name": "laravel/prompts",
-            "version": "v0.3.28",
+            "version": "v0.3.29",
             "source": {
                 "type": "git",
                 "url": "https://github.com/laravel/prompts.git",
-                "reference": "72247703c4d4ac1d6122955c90433aa9429bd236"
+                "reference": "2620e1a43526a13e9e22a55fc5d3a681718e9ff2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/laravel/prompts/zipball/72247703c4d4ac1d6122955c90433aa9429bd236",
-                "reference": "72247703c4d4ac1d6122955c90433aa9429bd236",
+                "url": "https://api.github.com/repos/laravel/prompts/zipball/2620e1a43526a13e9e22a55fc5d3a681718e9ff2",
+                "reference": "2620e1a43526a13e9e22a55fc5d3a681718e9ff2",
                 "shasum": ""
             },
             "require": {
@@ -2422,10 +2423,10 @@
             ],
             "description": "Add beautiful and user-friendly forms to your command-line applications.",
             "support": {
-                "source": "https://github.com/laravel/prompts/tree/v0.3.28"
+                "source": "https://github.com/laravel/prompts/tree/v0.3.29"
             },
-            "time": "2026-11-23T14:41:10+00:00",
-            "published-time": "2026-11-24T16:27:03+00:00"
+            "time": "2026-12-07T15:51:45+00:00",
+            "published-time": "2026-12-08T16:31:50+00:00"
         },
         {
             "name": "laravel/sanctum",
@@ -4247,16 +4248,16 @@
         },
         {
             "name": "pollora/colt",
-            "version": "11.1.0",
+            "version": "v11.1.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Pollora/colt.git",
-                "reference": "0c64f186f9ef70d2a9fdad5e87fab3d4775af4d2"
+                "reference": "564e7eac74b6b1aaea3b72853fe987e19ca8f156"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Pollora/colt/zipball/0c64f186f9ef70d2a9fdad5e87fab3d4775af4d2",
-                "reference": "0c64f186f9ef70d2a9fdad5e87fab3d4775af4d2",
+                "url": "https://api.github.com/repos/Pollora/colt/zipball/564e7eac74b6b1aaea3b72853fe987e19ca8f156",
+                "reference": "564e7eac74b6b1aaea3b72853fe987e19ca8f156",
                 "shasum": ""
             },
             "require": {
@@ -4275,7 +4276,7 @@
                 "mockery/mockery": "^1.4.4",
                 "orchestra/testbench": "^10.0 || ^11.0",
                 "pestphp/pest": "^3.8",
-                "pollora/harness": "^0.1.30",
+                "pollora/harness": "^0.1.45",
                 "symfony/thanks": "^1.0"
             },
             "type": "library",
@@ -4287,7 +4288,7 @@
                 },
                 "patches": {
                     "php-stubs/wordpress-stubs": {
-                        "Rename __ to __wp so Laravel can declare __()": "https://raw.githubusercontent.com/Pollora/framework/b26034b3306c96098f756c0ca80631a596db25c9/patches/wordpress-stubs.patch"
+                        "Rename __ to __wp so Laravel can declare __()": "https://raw.githubusercontent.com/Pollora/framework/df6dc22761e0d3b6d108b092d6dfb59e26b7febe/patches/wordpress-stubs.patch"
                     }
                 },
                 "branch-alias": {
@@ -4320,10 +4321,11 @@
             "description": "Use WordPress backend with Laravel or any PHP framework",
             "homepage": "http://github.com/Pollora/colt",
             "support": {
-                "source": "https://github.com/Pollora/colt/tree/11.1.0"
+                "issues": "https://github.com/Pollora/colt/issues",
+                "source": "https://github.com/Pollora/colt/tree/v11.1.1"
             },
-            "time": "2026-11-19T07:58:43+00:00",
-            "published-time": "2026-11-19T08:04:35+00:00"
+            "time": "2026-12-09T09:32:23+00:00",
+            "published-time": "2026-12-09T09:41:12+00:00"
         },
         {
             "name": "pollora/discovery",
@@ -4439,16 +4441,16 @@
         },
         {
             "name": "pollora/framework",
-            "version": "v13.45.4",
+            "version": "v13.45.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Pollora/framework.git",
-                "reference": "63532b9120f2031bbf0f49b93af680ad6e1b39e0"
+                "reference": "17997fb41690e6fe1e3b20e0969a428ac7d67637"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Pollora/framework/zipball/63532b9120f2031bbf0f49b93af680ad6e1b39e0",
-                "reference": "63532b9120f2031bbf0f49b93af680ad6e1b39e0",
+                "url": "https://api.github.com/repos/Pollora/framework/zipball/17997fb41690e6fe1e3b20e0969a428ac7d67637",
+                "reference": "17997fb41690e6fe1e3b20e0969a428ac7d67637",
                 "shasum": ""
             },
             "require": {
@@ -4533,14 +4535,19 @@
                 },
                 "patches": {
                     "johnpbloch/wordpress-core": {
-                        "Patch __ method in l10n to stop conflicting with Laravel": "https://raw.githubusercontent.com/Pollora/framework/5681565cb42923cdec3b1c0e855a2721b8bc3724/patches/wordpress-core.patch"
+                        "Patch __ method in l10n to stop conflicting with Laravel": "https://raw.githubusercontent.com/Pollora/framework/6ce98924e4f32fe0e446fe91467562dfbd3c735a/patches/wordpress-core.patch"
                     },
                     "php-stubs/wordpress-stubs": {
-                        "Rename __ to __wp so Laravel can declare __()": "https://raw.githubusercontent.com/Pollora/framework/b26034b3306c96098f756c0ca80631a596db25c9/patches/wordpress-stubs.patch"
+                        "Rename __ to __wp so Laravel can declare __()": "https://raw.githubusercontent.com/Pollora/framework/df6dc22761e0d3b6d108b092d6dfb59e26b7febe/patches/wordpress-stubs.patch"
                     }
                 },
                 "branch-alias": {
                     "dev-develop": "13.x-dev"
+                },
+                "composer-patches": {
+                    "ignore-dependency-patches": [
+                        "pollora/colt"
+                    ]
                 }
             },
             "autoload": {
@@ -4574,8 +4581,8 @@
                 "issues": "https://github.com/Pollora/framework/issues",
                 "source": "https://github.com/Pollora/framework"
             },
-            "time": "2026-12-08T09:14:45+00:00",
-            "published-time": "2026-12-08T09:15:12+00:00"
+            "time": "2026-12-09T10:59:43+00:00",
+            "published-time": "2026-12-09T11:00:02+00:00"
         },
         {
             "name": "pollora/helper-overrider",
@@ -7336,16 +7343,16 @@
         },
         {
             "name": "symfony/polyfill-intl-grapheme",
-            "version": "v1.43.3",
+            "version": "v1.44.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/polyfill-intl-grapheme.git",
-                "reference": "5a8f33c87aeecffce24e721b5064fab05f4becf8"
+                "reference": "68f4e4ee12c3f5195dc32ba01e9a2fb56c998ea9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/polyfill-intl-grapheme/zipball/5a8f33c87aeecffce24e721b5064fab05f4becf8",
-                "reference": "5a8f33c87aeecffce24e721b5064fab05f4becf8",
+                "url": "https://api.github.com/repos/symfony/polyfill-intl-grapheme/zipball/68f4e4ee12c3f5195dc32ba01e9a2fb56c998ea9",
+                "reference": "68f4e4ee12c3f5195dc32ba01e9a2fb56c998ea9",
                 "shasum": ""
             },
             "require": {
@@ -7394,7 +7401,7 @@
                 "shim"
             ],
             "support": {
-                "source": "https://github.com/symfony/polyfill-intl-grapheme/tree/v1.43.3"
+                "source": "https://github.com/symfony/polyfill-intl-grapheme/tree/v1.44.1"
             },
             "funding": [
                 {
@@ -7414,8 +7421,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-15T09:18:53+00:00",
-            "published-time": "2026-10-28T10:07:44+00:00"
+            "time": "2026-12-05T12:29:26+00:00",
+            "published-time": "2026-12-05T15:40:28+00:00"
         },
         {
             "name": "symfony/polyfill-intl-idn",
@@ -7593,16 +7600,16 @@
         },
         {
             "name": "symfony/polyfill-mbstring",
-            "version": "v1.43.3",
+            "version": "v1.44.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/polyfill-mbstring.git",
-                "reference": "122889ed24dc000165bcbfd77ec412f15cbdfc6a"
+                "reference": "405fab322b57b5de45db8af1b1ef00d2190c8637"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/polyfill-mbstring/zipball/122889ed24dc000165bcbfd77ec412f15cbdfc6a",
-                "reference": "122889ed24dc000165bcbfd77ec412f15cbdfc6a",
+                "url": "https://api.github.com/repos/symfony/polyfill-mbstring/zipball/405fab322b57b5de45db8af1b1ef00d2190c8637",
+                "reference": "405fab322b57b5de45db8af1b1ef00d2190c8637",
                 "shasum": ""
             },
             "require": {
@@ -7654,7 +7661,7 @@
                 "shim"
             ],
             "support": {
-                "source": "https://github.com/symfony/polyfill-mbstring/tree/v1.43.3"
+                "source": "https://github.com/symfony/polyfill-mbstring/tree/v1.44.1"
             },
             "funding": [
                 {
@@ -7674,8 +7681,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-28T09:35:49+00:00",
-            "published-time": "2026-10-28T10:07:45+00:00"
+            "time": "2026-12-05T12:29:41+00:00",
+            "published-time": "2026-12-05T15:40:28+00:00"
         },
         {
             "name": "symfony/polyfill-php80",
@@ -7845,16 +7852,16 @@
         },
         {
             "name": "symfony/polyfill-php83",
-            "version": "v1.43.0",
+            "version": "v1.44.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/polyfill-php83.git",
-                "reference": "80ccff923a8d61f73ebe9da0aa94e25232f004ce"
+                "reference": "8d93f651f4021e21a5f4bf8d993062bd7665d1b0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/polyfill-php83/zipball/80ccff923a8d61f73ebe9da0aa94e25232f004ce",
-                "reference": "80ccff923a8d61f73ebe9da0aa94e25232f004ce",
+                "url": "https://api.github.com/repos/symfony/polyfill-php83/zipball/8d93f651f4021e21a5f4bf8d993062bd7665d1b0",
+                "reference": "8d93f651f4021e21a5f4bf8d993062bd7665d1b0",
                 "shasum": ""
             },
             "require": {
@@ -7901,7 +7908,7 @@
                 "shim"
             ],
             "support": {
-                "source": "https://github.com/symfony/polyfill-php83/tree/v1.43.0"
+                "source": "https://github.com/symfony/polyfill-php83/tree/v1.44.1"
             },
             "funding": [
                 {
@@ -7921,8 +7928,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-09-25T15:50:05+00:00",
-            "published-time": "2026-09-30T10:23:43+00:00"
+            "time": "2026-12-05T12:29:41+00:00",
+            "published-time": "2026-12-05T15:40:21+00:00"
         },
         {
             "name": "symfony/polyfill-php84",
@@ -8088,16 +8095,16 @@
         },
         {
             "name": "symfony/polyfill-php86",
-            "version": "v1.43.0",
+            "version": "v1.44.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/polyfill-php86.git",
-                "reference": "8840df45b24f33a49dc419fa18dc0057231ae1d8"
+                "reference": "f21550b79a9ab7aafc90c05837329890eed078af"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/polyfill-php86/zipball/8840df45b24f33a49dc419fa18dc0057231ae1d8",
-                "reference": "8840df45b24f33a49dc419fa18dc0057231ae1d8",
+                "url": "https://api.github.com/repos/symfony/polyfill-php86/zipball/f21550b79a9ab7aafc90c05837329890eed078af",
+                "reference": "f21550b79a9ab7aafc90c05837329890eed078af",
                 "shasum": ""
             },
             "require": {
@@ -8144,7 +8151,7 @@
                 "shim"
             ],
             "support": {
-                "source": "https://github.com/symfony/polyfill-php86/tree/v1.43.0"
+                "source": "https://github.com/symfony/polyfill-php86/tree/v1.44.1"
             },
             "funding": [
                 {
@@ -8164,8 +8171,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-09-25T15:46:47+00:00",
-            "published-time": "2026-09-30T10:23:43+00:00"
+            "time": "2026-12-05T12:28:43+00:00",
+            "published-time": "2026-12-05T15:40:21+00:00"
         },
         {
             "name": "symfony/polyfill-time",
