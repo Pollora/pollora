@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased](https://github.com/Pollora/pollora/compare/v13.46.0...main)
 
+### Changed
+- The lock moves six Pollora packages to their patch releases: `pollora/abilities` v1.0.4, `pollora/block-bindings` v0.2.4, `pollora/media` v0.10.3 (focal points and private media no longer touch the meta of an id that is not an attachment), `pollora/meta` v0.1.5 (a negative object id is ignored), `pollora/schedule` v1.1.3 and `pollora/wordpress-args` 2.0.1. The others are development-only or typing changes.
+
+To update an existing project: `composer update pollora/abilities pollora/block-bindings pollora/media pollora/meta pollora/schedule pollora/wordpress-args`.
+
 ## [v13.46.0](https://github.com/Pollora/pollora/compare/v13.45.5...v13.46.0) - 2026-12-09
 
 ### Changed
