@@ -144,6 +144,7 @@ jobs:
         uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6.5.0
         with:
           node-version: ${{ matrix.node }}
+          package-manager-cache: false
 
       # `npm ci`, not `npm install`: it is the only one that fails on a
       # package-lock.json that disagrees with itself, which is exactly the
