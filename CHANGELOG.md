@@ -5,7 +5,9 @@ All notable changes to the Pollora skeleton will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased](https://github.com/Pollora/pollora/compare/v13.46.0...main)
+## [Unreleased](https://github.com/Pollora/pollora/compare/v13.46.1...main)
+
+## [v13.46.1](https://github.com/Pollora/pollora/compare/v13.46.0...v13.46.1) - 2026-12-10
 
 ### Changed
 - The lock moves six Pollora packages to their patch releases: `pollora/abilities` v1.0.4, `pollora/block-bindings` v0.2.4, `pollora/media` v0.10.3 (focal points and private media no longer touch the meta of an id that is not an attachment), `pollora/meta` v0.1.5 (a negative object id is ignored), `pollora/schedule` v1.1.3 and `pollora/wordpress-args` 2.0.1. The others are development-only or typing changes.
