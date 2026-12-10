@@ -83,7 +83,10 @@ fi
 # "name old new" for every other package that moved, came in or left.
 moved=$(LC_ALL=C join -a1 -a2 -e none -o 0,1.2,2.2 <(echo "$old_packages") <(locked_packages) \
     | awk -v framework="$package" '$1 != framework && $2 != $3')
-also=$(awk '{printf "%s`%s` %s → %s", (NR > 1 ? ", " : ""), $1, $2, $3}' <<<"$moved")
+also=
+if [ -n "$moved" ]; then
+    also=$(awk '{printf "%s`%s` %s → %s", (NR > 1 ? ", " : ""), $1, $2, $3}' <<<"$moved")
+fi
 
 if [ "$old_patches" = "$(locked_patches)" ]; then
     patches_changed=false

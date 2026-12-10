@@ -71,6 +71,13 @@ check "in the changelog too" changelog 'The lock also moves `pollora/roles` v0.1
 check "no patch, no change of patches" line "patches_changed=false"
 
 project v13.9.0 v0.1.0
+lock "$dir/next.lock" v13.10.0 v0.1.0
+run
+check "the framework alone moved" line "changed=true"
+check "and nothing else is named" line "also="
+check "nor in the changelog" bash -c '! grep -qF "also moves" "$0"' "$dir/project/CHANGELOG.md"
+
+project v13.9.0 v0.1.0
 lock "$dir/next.lock" v13.10.0 v0.2.0 patches/fix.patch
 run
 check "a patch of a package that moved is seen" line "patches_changed=true"
