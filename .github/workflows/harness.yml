@@ -10,7 +10,7 @@ permissions: {}
 
 jobs:
   harness:
-    uses: Pollora/harness/.github/workflows/template.yml@v0.1.49
+    uses: Pollora/harness/.github/workflows/template.yml@v0.1.51
     with:
       mode: enforce
     permissions:
