@@ -4441,16 +4441,16 @@
         },
         {
             "name": "pollora/framework",
-            "version": "v13.46.0",
+            "version": "v13.46.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Pollora/framework.git",
-                "reference": "6a21d23460d5720b9e38df95f147e8ed4a08e5d7"
+                "reference": "dc41dee52cbc0271ef6f4404f961e8b8b3a2ca74"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Pollora/framework/zipball/6a21d23460d5720b9e38df95f147e8ed4a08e5d7",
-                "reference": "6a21d23460d5720b9e38df95f147e8ed4a08e5d7",
+                "url": "https://api.github.com/repos/Pollora/framework/zipball/dc41dee52cbc0271ef6f4404f961e8b8b3a2ca74",
+                "reference": "dc41dee52cbc0271ef6f4404f961e8b8b3a2ca74",
                 "shasum": ""
             },
             "require": {
@@ -4461,7 +4461,7 @@
                 "illuminate/database": "^13.46",
                 "illuminate/routing": "^13.46",
                 "illuminate/support": "^13.46",
-                "laravel/prompts": "^0.3.28",
+                "laravel/prompts": "^0.3.29",
                 "log1x/sage-directives": "^2.0",
                 "nwidart/laravel-modules": "^13.4",
                 "php": "^8.3",
@@ -4494,15 +4494,15 @@
                 "antecedent/patchwork": "^2.2",
                 "brain/monkey": "^2.8",
                 "driftingly/rector-laravel": "^2.6",
-                "larastan/larastan": "^3.15",
+                "larastan/larastan": "^3.16",
                 "laravel/pint": "^v1.32.3",
                 "mockery/mockery": "^1.6.15",
-                "orchestra/testbench": "^11.3.0",
+                "orchestra/testbench": "^11.3.1",
                 "pestphp/pest": "^v3.8.2",
                 "pestphp/pest-plugin-type-coverage": "^3.6.1",
-                "php-stubs/wordpress-stubs": "^7.1",
+                "php-stubs/wordpress-stubs": "^7.2",
                 "phpstan/phpstan": "^2.4",
-                "pollora/harness": "^0.1.46",
+                "pollora/harness": "^0.1.54",
                 "symfony/var-dumper": "^7.4 || ^8.0",
                 "symplify/vendor-patches": "^12.1",
                 "szepeviktor/phpstan-wordpress": "*",
@@ -4581,8 +4581,8 @@
                 "issues": "https://github.com/Pollora/framework/issues",
                 "source": "https://github.com/Pollora/framework"
             },
-            "time": "2026-12-09T20:53:04+00:00",
-            "published-time": "2026-12-09T21:04:21+00:00"
+            "time": "2026-12-15T08:52:39+00:00",
+            "published-time": "2026-12-15T08:52:51+00:00"
         },
         {
             "name": "pollora/helper-overrider",
