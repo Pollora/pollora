@@ -5,7 +5,12 @@ All notable changes to the Pollora skeleton will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased](https://github.com/Pollora/pollora/compare/v13.46.1...main)
+## [Unreleased](https://github.com/Pollora/pollora/compare/v13.46.2...main)
+
+## [v13.46.2](https://github.com/Pollora/pollora/compare/v13.46.1...v13.46.2) - 2026-12-15
+
+### Changed
+- The lock moves `pollora/framework` to v13.46.1: PHPStan at level max with no baseline in the framework, ports for the Theme, Modules and Plugin application layers, and a list of fixes (`wp_mail()` attachments given as a text, `UserDeleted` for a user whose role was removed, menu items without children, `PluginUpdated` and `ThemeUpdated` on automatic updates, the theme repository cache, and the page template list that walked `node_modules`). `ModuleCollection` and `PluginCollection` are deprecated for `ModuleList` and `PluginList`; nothing to do on a project.
 
 ## [v13.46.1](https://github.com/Pollora/pollora/compare/v13.46.0...v13.46.1) - 2026-12-10
 
