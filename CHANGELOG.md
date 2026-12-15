@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased](https://github.com/Pollora/pollora/compare/v13.46.2...main)
 
+### Changed
+- The lock moves `laravel/framework` to v13.47.0, with the Symfony 7.4.26 components, Guzzle 8.7.0, `league/commonmark` 2.10.12 and `webmozart/assert` 2.6.0 it pulls in. The constraints do not change: `laravel/sanctum` keeps `^4.3 || ^5.0` and `laravel/framework` keeps `^13.45`.
+
 ## [v13.46.2](https://github.com/Pollora/pollora/compare/v13.46.1...v13.46.2) - 2026-12-15
 
 ### Changed
