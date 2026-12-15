@@ -5,7 +5,9 @@ All notable changes to the Pollora skeleton will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased](https://github.com/Pollora/pollora/compare/v13.46.2...main)
+## [Unreleased](https://github.com/Pollora/pollora/compare/v13.46.3...main)
+
+## [v13.46.3](https://github.com/Pollora/pollora/compare/v13.46.2...v13.46.3) - 2026-12-15
 
 ### Changed
 - The lock moves `laravel/framework` to v13.47.0, with the Symfony 7.4.26 components, Guzzle 8.7.0, `league/commonmark` 2.10.12 and `webmozart/assert` 2.6.0 it pulls in. The constraints do not change: `laravel/sanctum` keeps `^4.3 || ^5.0` and `laravel/framework` keeps `^13.45`.
