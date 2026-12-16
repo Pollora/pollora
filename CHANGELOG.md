@@ -14,6 +14,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `config/boost.php`, so that `boost:install` writes the guidelines of Claude Code into `AGENTS.md`.
 
 ### Changed
+
+- The lock pins **Laravel 13.48.0** (it pinned 13.47.0). An existing project gets it with `composer update laravel/framework --with-dependencies`.
 - `CLAUDE.md` only imports `AGENTS.md`, and no longer imports the instructions of the framework repository.
 
 To update an existing project: `composer require --dev pollora/nectar`, then copy `.mcp.json`, `AGENTS.md`, `CLAUDE.md` and `config/boost.php` from the skeleton.
