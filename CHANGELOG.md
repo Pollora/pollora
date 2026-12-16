@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased](https://github.com/Pollora/pollora/compare/v13.46.3...main)
 
+### Added
+- `pollora/nectar` v1.9.3 in `require-dev`, which brings `laravel/boost`, `laravel/mcp`, `laravel/roster`, `orchestra/sidekick` and `composer/semver` into the lock. On a `local` or debug project Boost also registers a `/_boost/browser-logs` route and may add its browser log script to Laravel HTML pages; `BOOST_BROWSER_LOGS_WATCHER=false` turns both off.
+- `.mcp.json` with two MCP servers: `pollora-nectar` (through `ddev exec` on a DDEV project, the local `php` otherwise) and `pollora-docs` (`https://pollora.dev/mcp`).
+- `AGENTS.md`, the instructions of coding agents, with the "Pollora first" rules.
+- `config/boost.php`, so that `boost:install` writes the guidelines of Claude Code into `AGENTS.md`.
+
+### Changed
+- `CLAUDE.md` only imports `AGENTS.md`, and no longer imports the instructions of the framework repository.
+
+To update an existing project: `composer require --dev pollora/nectar`, then copy `.mcp.json`, `AGENTS.md`, `CLAUDE.md` and `config/boost.php` from the skeleton.
+
 ### Security
 - The lock moves `symfony/error-handler`, `symfony/http-foundation`, `symfony/http-kernel`, `symfony/mailer`, `symfony/mime` and `symfony/routing` from v7.4.26 to v7.4.27, which fixes the 25 advisories `composer audit` reported on them on 2026-12-16. No constraint changes.
 
