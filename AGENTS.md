@@ -20,7 +20,7 @@ php artisan pollora:install              # install WordPress
 php artisan pollora:make:theme my-theme  # create and scaffold a theme
 php artisan pollora:make:post-type Event # also: make:taxonomy, make:action, make:filter
 php artisan pollora:doctor               # diagnose the installation
-php artisan test                         # tests
+php artisan test                         # tests (--filter=name for one)
 vendor/bin/pint                          # code style
 ```
 
@@ -31,6 +31,32 @@ vendor/bin/pint                          # code style
 - `routes/web.php`: WordPress templates resolve to the theme's Blade views with no route. Use `Route::wp()` when a request needs a controller, middleware or a name.
 - `public/cms/` is WordPress core and `vendor/` the dependencies: never edit them. `public/content/` holds plugins and uploads.
 
+## Themes and front end
+
+```
+themes/{name}/
+├── app/             # classes and service providers
+├── config/          # menus, supports, images, sidebars…
+├── resources/
+│   ├── assets/      # JS, CSS, fonts, images
+│   └── views/       # Blade templates, and blocks in views/blocks/
+├── functions.php
+├── theme.json
+└── vite.config.js
+```
+
+Each theme builds its own assets with Vite (the default theme styles with Tailwind CSS 4): in `themes/{name}`, `npm run dev` for HMR and `npm run build` for production, which writes to `public/build/theme/{name}/`. `npm run build` at the root builds `resources/` only. Rebuild after a front-end change.
+
+[Sage Directives](https://log1x.github.io/sage-directives-docs/) are installed for WordPress data in Blade:
+
+```blade
+@posts
+    <h2>@title</h2>
+    <a href="@permalink">@published</a>
+    @content
+@endposts
+```
+
 ## Pollora first
 
 Use what the framework offers before the raw WordPress function.
@@ -40,7 +66,7 @@ Use what the framework offers before the raw WordPress function.
 | Hook | `#[Action]`, `#[Filter]` (`Pollora\Attributes`) on a method | `add_action()`, `add_filter()` |
 | Post type, taxonomy | `#[PostType]`, `#[Taxonomy]` on a class | `register_post_type()`, `register_taxonomy()` |
 | Post meta | `#[Meta]` on a typed property | `register_meta()` |
-| Read posts, terms, users | Colt models (`Pollora\Models\Post`, `Term`, `User`…) for Eloquent; `Pollora\Support\Facades\PostQuery` when you need a `WP_Query` | raw `$wpdb`, argument arrays |
+| Read posts, terms, users | Colt models (`Pollora\Models\Post`, `Term`, `User`…) for Eloquent; `pollora/query` when you need a `WP_Query` (`Pollora\Support\Facades\PostQuery`, with `TaxQuery` and `MetaQuery`) | raw `$wpdb`, argument arrays |
 | Ability (AI agents, MCP) | `#[Ability]` on an `AbilityHandler` class | `wp_register_ability()` |
 | AJAX | `#[Ajax]` on a method: logged-in users and nonce by default | `wp_ajax_*` hooks |
 | REST route | `#[WpRestRoute]` with a permission callback: without one the route is refused | `register_rest_route()` |

@@ -7,7 +7,7 @@
 - Enable **strict types** (`declare(strict_types=1);`) in all PHP files.
 - Define **explicit types for arrays** and enforce them using **PHPStan** (`array shapes` or dedicated DTOs).
 - No business logic should live in controllers or route files — **respect separation of concerns**.
-- Avoid using static facades like `DB::`; prefer clean service injection or `Model::query()` style logic.
+- Avoid `DB::` queries; prefer clean service injection or `Model::query()` style logic.
 
 ## 2. 🧱 Architecture
 
