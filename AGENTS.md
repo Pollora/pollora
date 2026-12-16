@@ -13,7 +13,7 @@ A [Pollora](https://pollora.dev) project: WordPress running inside a Laravel app
 
 ## Commands
 
-With DDEV, prefix PHP commands with `ddev` (`ddev artisan`, `ddev composer`, `ddev wp`).
+With DDEV, run them as `ddev exec php artisan …` and `ddev exec vendor/bin/pint`; `ddev composer` and `ddev wp` exist as they are.
 
 ```bash
 php artisan pollora:install              # install WordPress

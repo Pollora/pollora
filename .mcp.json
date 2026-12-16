@@ -4,7 +4,7 @@
             "command": "sh",
             "args": [
                 "-c",
-                "if [ -f .ddev/config.yaml ] && command -v ddev >/dev/null 2>&1; then exec ddev exec php artisan nectar:mcp; else exec php artisan nectar:mcp; fi"
+                "if [ \"$IS_DDEV_PROJECT\" != true ] && [ -f .ddev/config.yaml ] && command -v ddev >/dev/null 2>&1; then exec ddev exec php artisan nectar:mcp; else exec php artisan nectar:mcp; fi"
             ]
         },
         "pollora-docs": {
