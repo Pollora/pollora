@@ -751,3 +751,66 @@ function checkContentDirectories(): void
         return $status === 200 ? true : "a plugin stylesheet ({$plugin}) answered {$status}";
     });
 }
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Agent foundation — the MCP server a new project declares answers
+// ─────────────────────────────────────────────────────────────────────────────
+
+/**
+ * Start pollora-nectar exactly as .mcp.json declares it and speak MCP to it.
+ *
+ * The protocol travels on stdout, so one stray line there (a notice, a banner)
+ * breaks the client: every line has to be a JSON-RPC message. pollora-docs is a
+ * remote server and is left alone, a suite should not depend on pollora.dev.
+ */
+function checkAgentFoundation(): void
+{
+    section('Agent foundation — .mcp.json');
+
+    test('The pollora-nectar server answers, with a clean stdout', function () {
+        $config = json_decode((string) file_get_contents(base_path().'/.mcp.json'), true, 512, JSON_THROW_ON_ERROR);
+        $server = $config['mcpServers']['pollora-nectar'];
+
+        $process = proc_open(
+            [$server['command'], ...$server['args']],
+            [['pipe', 'r'], ['pipe', 'w'], ['pipe', 'w']],
+            $pipes,
+            base_path(),
+        );
+
+        if (! is_resource($process)) {
+            return 'the server could not be started';
+        }
+
+        foreach ([
+            ['jsonrpc' => '2.0', 'id' => 1, 'method' => 'initialize', 'params' => [
+                'protocolVersion' => '2025-06-18',
+                'capabilities' => (object) [],
+                'clientInfo' => ['name' => 'pollora-install-tests', 'version' => '1'],
+            ]],
+            ['jsonrpc' => '2.0', 'method' => 'notifications/initialized'],
+            ['jsonrpc' => '2.0', 'id' => 2, 'method' => 'tools/list'],
+        ] as $message) {
+            fwrite($pipes[0], json_encode($message)."\n");
+        }
+
+        fclose($pipes[0]);
+        $stdout = trim((string) stream_get_contents($pipes[1]));
+        $stderr = trim((string) stream_get_contents($pipes[2]));
+        proc_close($process);
+
+        $tools = [];
+
+        foreach (explode("\n", $stdout) as $line) {
+            $message = json_decode($line, true);
+
+            if (! is_array($message) || ($message['jsonrpc'] ?? null) !== '2.0') {
+                return 'not a JSON-RPC line: '.substr($line.$stderr, 0, 200);
+            }
+
+            $tools = array_merge($tools, array_column($message['result']['tools'] ?? [], 'name'));
+        }
+
+        return $tools !== [] ?: 'no tool listed: '.substr($stdout.$stderr, 0, 200);
+    });
+}

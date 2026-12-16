@@ -62,7 +62,15 @@ ddev exec php artisan pollora:install
 Without DDEV: PHP 8.3+, Composer 2, Node 20+, and a database. `composer setup`
 runs the whole sequence.
 
-See [CLAUDE.md](CLAUDE.md) for the fuller development setup.
+See [AGENTS.md](AGENTS.md) for the layout and the everyday commands. It ships to
+every new project, as `CLAUDE.md`, `.mcp.json` and `config/boost.php` do: keep
+what concerns this repository alone out of them.
+
+## Releases
+
+Versions follow the Laravel major (Pollora 13.x targets Laravel 13.x). When
+tagging, move the Unreleased items of [CHANGELOG.md](CHANGELOG.md) under the new
+version. Themes are not versioned here: they are generated at install time.
 
 ## Checking your change
 
