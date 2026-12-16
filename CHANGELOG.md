@@ -18,6 +18,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 To update an existing project: `composer require --dev pollora/nectar`, then copy `.mcp.json`, `AGENTS.md`, `CLAUDE.md` and `config/boost.php` from the skeleton.
 
+### Fixed
+- Including `wp-load.php` or `wp-login.php` from a running request no longer answers with a 500 error (`Call to a member function make() on true`): `public/wp-config.php` now does nothing when WordPress is already loaded. This is what broke the hidden login URL of `pollora/portcullis`. An existing project adds the same lines at the top of its own `public/wp-config.php`.
+
 ### Security
 - The lock moves `symfony/error-handler`, `symfony/http-foundation`, `symfony/http-kernel`, `symfony/mailer`, `symfony/mime` and `symfony/routing` from v7.4.26 to v7.4.27, which fixes the 25 advisories `composer audit` reported on them on 2026-12-16. No constraint changes.
 
