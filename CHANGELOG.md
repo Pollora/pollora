@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased](https://github.com/Pollora/pollora/compare/v13.46.3...main)
 
+### Added
+- `pollora/nectar` v1.9.3 in `require-dev`, which brings `laravel/boost`, `laravel/mcp`, `laravel/roster`, `orchestra/sidekick` and `composer/semver` into the lock. With Boost installed, a `local` project also gets its browser log script in HTML pages; set `BOOST_BROWSER_LOGS_WATCHER=false` to turn it off.
+- `.mcp.json` with two MCP servers: `pollora-nectar` (through `ddev exec` on a DDEV project, the local `php` otherwise) and `pollora-docs` (`https://pollora.dev/mcp`).
+- `AGENTS.md`, the instructions of coding agents, with the "Pollora first" rules.
+- `config/boost.php`, so that `boost:install` writes the guidelines of Claude Code into `AGENTS.md`.
+
+### Changed
+- `CLAUDE.md` only imports `AGENTS.md`, and no longer imports the instructions of the framework repository.
+
+To update an existing project: `composer require --dev pollora/nectar`, then copy `.mcp.json`, `AGENTS.md`, `CLAUDE.md` and `config/boost.php` from the skeleton.
+
 ## [v13.46.3](https://github.com/Pollora/pollora/compare/v13.46.2...v13.46.3) - 2026-12-15
 
 ### Changed

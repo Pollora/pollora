@@ -22,15 +22,19 @@
 
 | Directory                        | Purpose                                                   |
 |----------------------------------|-----------------------------------------------------------|
-| `src/Http/Controllers`           | Controllers, lightweight, no business logic               |
-| `src/Http/Requests`             | Request validation objects                                |
-| `src/Actions`                   | Domain-specific use cases, named using `CreateX`, `UpdateX`, etc. |
-| `src/Models`                    | Business models or Eloquent models if using Laravel (no `fillable`) |
-| `src/DTO/`                      | Strongly typed data transfer objects                      |
-| `src/Services/`                 | Application-level services or third-party integrations    |
-| `database/migrations`           | Schema migrations, omit `down()` method entirely          |
+| `app/Cms`                        | WordPress declarations: post types, taxonomies, hooks     |
+| `app/Http/Controllers`           | Controllers, lightweight, no business logic               |
+| `app/Http/Requests`              | Request validation objects                                |
+| `app/Actions`                    | Domain-specific use cases, named using `CreateX`, `UpdateX`, etc. |
+| `app/Models`                     | Business models or Eloquent models (no `fillable`)        |
+| `app/DTO`                        | Strongly typed data transfer objects                      |
+| `app/Services`                   | Application-level services or third-party integrations    |
+| `app/Providers`                  | Service providers                                         |
+| `app/View/Components`            | Blade component classes                                   |
+| `database/migrations`            | Schema migrations, omit `down()` in new ones              |
+| `themes/{name}`                  | Themes, created with `php artisan pollora:make:theme`     |
 
-> 💡 If using Laravel: do not use abstract `Controller.php` base classes. Prefer clarity and modularity.
+> 💡 Do not put shared behavior in the abstract `app/Http/Controllers/Controller.php`. Prefer clarity and modularity.
 
 ---
 
@@ -45,12 +49,14 @@
 |-------------------------------------|----------------------------------------|
 | `tests/Feature/Http`                | Feature tests for controllers          |
 | `tests/Feature/Console`             | CLI command tests                      |
+| `tests/Feature/Installation`        | Checks of the installed site           |
 | `tests/Unit/Actions`                | Unit tests for business actions        |
 | `tests/Unit/Models`                 | Unit tests for models                  |
 | `tests/Unit/Services`               | Unit tests for service classes         |
 | `tests/Unit/DTO`                    | Unit tests for data structures         |
+| `tests/install`                     | Install scenarios (`composer test:install`), most of them drop the database |
 
-> ✔️ Run `composer lint` after editing or creating files  
+> ✔️ Run `vendor/bin/pint` after editing or creating files  
 > ✔️ Run `composer test` before submitting any code  
 > ❌ Do not delete any test without explicit approval
 
@@ -72,8 +78,8 @@
 - Ensure the following before marking a task as complete:
     - ✅ Code follows all defined conventions
     - ✅ All tests pass (`composer test`)
-    - ✅ Code is clean per linters (`composer lint`)
-    - ✅ No errors or warnings in static analysis (PHPStan)
+    - ✅ Code is clean per Pint (`vendor/bin/pint`)
+    - ✅ No errors or warnings in static analysis, when the project has it (the skeleton ships none)
     - ✅ Assets are compiled
 
 ---
@@ -110,6 +116,6 @@ consumers of your library:
 ## 💡 Recommendations
 - Use **service containers** for DI
 - Prefer **Value Objects/DTOs** over arrays
-- Use **PHPStan/Psalm** for static analysis
-- Use **Rector** for modernization
+- Add **PHPStan** for static analysis
+- Add **Rector** for modernization
 - Add **PHPDoc** for IDE support
