@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased](https://github.com/Pollora/pollora/compare/v13.46.3...main)
 
+### Fixed
+- Including `wp-load.php` or `wp-login.php` from a running request no longer answers with a 500 error (`Call to a member function make() on true`): `public/wp-config.php` now does nothing when WordPress is already loaded. This is what broke the hidden login URL of `pollora/portcullis`. An existing project adds the same lines at the top of its own `public/wp-config.php`.
+
 ## [v13.46.3](https://github.com/Pollora/pollora/compare/v13.46.2...v13.46.3) - 2026-12-15
 
 ### Changed

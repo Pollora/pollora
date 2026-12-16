@@ -4,6 +4,13 @@ declare(strict_types=1);
 
 // wp-config file to make the WordPress backend aware of our presence
 
+// The framework loads WordPress without this file. When code running in the
+// application then includes wp-load.php, WordPress requires it for the first
+// time: everything is loaded already, and booting again would fail.
+if (defined('WPINC')) {
+    return;
+}
+
 /*
 |--------------------------------------------------------------------------
 | Register The Auto Loader
