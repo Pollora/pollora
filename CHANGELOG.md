@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased](https://github.com/Pollora/pollora/compare/v13.46.3...main)
 
 ### Security
+- `composer.lock` locks `guzzlehttp/guzzle` 8.9.1 (high advisory, GHSA-jxpx-53gf-mvvw), `league/commonmark` 2.11.5 and `nesbot/carbon` 3.17.0 (medium and low advisories), with the Symfony translation 7.4.27 they pull in; `composer audit` reports nothing.
 - `package-lock.json` locks `vite` 7.3.8 (critical advisory, 7.0.0 to 7.3.7), `axios` 1.22 and `es-toolkit` 1.54 (high advisories, GHSA-mc5p-3gj7-h877 for the latter): `npm audit` reported them and the dependency audit gate (SEC-09) failed on every pull request. They are build-time dependencies, nothing of them ships to the browser except what Vite bundles.
 
 ### Added
