@@ -5,7 +5,9 @@ All notable changes to the Pollora skeleton will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased](https://github.com/Pollora/pollora/compare/v13.46.3...main)
+## [Unreleased](https://github.com/Pollora/pollora/compare/v13.49.0...main)
+
+## [v13.49.0](https://github.com/Pollora/pollora/compare/v13.46.3...v13.49.0) - 2026-12-28
 
 ### Security
 - `composer.lock` locks `guzzlehttp/guzzle` 8.9.1 (high advisory, GHSA-jxpx-53gf-mvvw), `league/commonmark` 2.11.5 and `nesbot/carbon` 3.17.0 (medium and low advisories), with the Symfony translation 7.4.27 they pull in; `composer audit` reports nothing.
@@ -19,10 +21,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- `composer.json` requires `pollora/framework` `^13.49.0` (it was `^13.45.2`), the release the lock pins.
 - The lock pins **WordPress 7.2.0** and **Laravel 13.49.0** (it pinned 13.47.0). An existing project gets it with `composer update laravel/framework --with-dependencies`.
 - `CLAUDE.md` only imports `AGENTS.md`, and no longer imports the instructions of the framework repository.
 
 To update an existing project: `composer require --dev pollora/nectar`, then copy `.mcp.json`, `AGENTS.md`, `CLAUDE.md` and `config/boost.php` from the skeleton.
+- A new project installs `pollora/framework` **v13.49.0**, which the lock now pins (it pinned v13.46.1). What changed is in the [framework's release notes](https://github.com/Pollora/framework/releases/tag/v13.49.0)
+- The lock also moves `nwidart/laravel-modules` v13.6.0 → v13.7.0, `pollora/abilities` v1.0.4 → v1.2.0, `pollora/nectar` v1.9.3 → v1.10.0, `spatie/php-structure-discoverer` 2.4.4 → 2.5.0
 
 ### Fixed
 - Including `wp-load.php` or `wp-login.php` from a running request no longer answers with a 500 error (`Call to a member function make() on true`): `public/wp-config.php` now does nothing when WordPress is already loaded. This is what broke the hidden login URL of `pollora/portcullis`. An existing project adds the same lines at the top of its own `public/wp-config.php`.
