@@ -7,7 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased](https://github.com/Pollora/pollora/compare/v13.49.0...main)
 
-## [v13.49.0](https://github.com/Pollora/pollora/compare/v13.46.1...v13.49.0) - 2026-12-28
+## [v13.49.0](https://github.com/Pollora/pollora/compare/v13.46.3...v13.49.0) - 2026-12-28
 
 ### Security
 - `composer.lock` locks `guzzlehttp/guzzle` 8.9.1 (high advisory, GHSA-jxpx-53gf-mvvw), `league/commonmark` 2.11.5 and `nesbot/carbon` 3.17.0 (medium and low advisories), with the Symfony translation 7.4.27 they pull in; `composer audit` reports nothing.
@@ -21,6 +21,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- `composer.json` requires `pollora/framework` `^13.49.0` (it was `^13.45.2`), the release the lock pins.
 - The lock pins **WordPress 7.2.0** and **Laravel 13.49.0** (it pinned 13.47.0). An existing project gets it with `composer update laravel/framework --with-dependencies`.
 - `CLAUDE.md` only imports `AGENTS.md`, and no longer imports the instructions of the framework repository.
 

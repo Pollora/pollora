@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "60db056fe53e1a868cac9ee03928d3d3",
+    "content-hash": "b4b3760a894b96b898b9056cc132e8c4",
     "packages": [
         {
             "name": "barryvdh/laravel-ide-helper",
