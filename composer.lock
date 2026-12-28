@@ -3763,16 +3763,16 @@
         },
         {
             "name": "nwidart/laravel-modules",
-            "version": "v13.6.0",
+            "version": "v13.7.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/nWidart/laravel-modules.git",
-                "reference": "599c5904a24078a6f2e51340243562b686414b25"
+                "reference": "a963906623e732df61454ea613dd97b65273b2b0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nWidart/laravel-modules/zipball/599c5904a24078a6f2e51340243562b686414b25",
-                "reference": "599c5904a24078a6f2e51340243562b686414b25",
+                "url": "https://api.github.com/repos/nWidart/laravel-modules/zipball/a963906623e732df61454ea613dd97b65273b2b0",
+                "reference": "a963906623e732df61454ea613dd97b65273b2b0",
                 "shasum": ""
             },
             "require": {
@@ -3839,7 +3839,7 @@
             ],
             "support": {
                 "issues": "https://github.com/nWidart/laravel-modules/issues",
-                "source": "https://github.com/nWidart/laravel-modules/tree/v13.6.0"
+                "source": "https://github.com/nWidart/laravel-modules/tree/v13.7.0"
             },
             "funding": [
                 {
@@ -3851,8 +3851,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-26T19:48:10+00:00",
-            "published-time": "2026-11-26T19:48:22+00:00"
+            "time": "2026-12-22T07:16:45+00:00",
+            "published-time": "2026-12-22T07:17:11+00:00"
         },
         {
             "name": "phpoption/phpoption",
@@ -3932,16 +3932,16 @@
         },
         {
             "name": "pollora/abilities",
-            "version": "v1.0.4",
+            "version": "v1.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Pollora/abilities.git",
-                "reference": "5703c605a27562c4bf401a21b9f7522734d96afa"
+                "reference": "aaabc41ba22dcc8ab3ccd1bbe547137f30884b93"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Pollora/abilities/zipball/5703c605a27562c4bf401a21b9f7522734d96afa",
-                "reference": "5703c605a27562c4bf401a21b9f7522734d96afa",
+                "url": "https://api.github.com/repos/Pollora/abilities/zipball/aaabc41ba22dcc8ab3ccd1bbe547137f30884b93",
+                "reference": "aaabc41ba22dcc8ab3ccd1bbe547137f30884b93",
                 "shasum": ""
             },
             "require": {
@@ -3954,10 +3954,13 @@
                 "mockery/mockery": "^1.6",
                 "pestphp/pest": "^3.8",
                 "phpstan/phpstan": "^2.1",
-                "pollora/harness": "^0.1.48"
+                "pollora/harness": "^0.1.53"
             },
             "type": "library",
             "autoload": {
+                "files": [
+                    "bootstrap.php"
+                ],
                 "psr-4": {
                     "Pollora\\Abilities\\": "src/"
                 }
@@ -3982,10 +3985,10 @@
             ],
             "support": {
                 "issues": "https://github.com/Pollora/abilities/issues",
-                "source": "https://github.com/Pollora/abilities/tree/v1.0.4"
+                "source": "https://github.com/Pollora/abilities/tree/v1.2.0"
             },
-            "time": "2026-12-10T09:51:30+00:00",
-            "published-time": "2026-12-10T09:51:43+00:00"
+            "time": "2026-12-16T17:08:48+00:00",
+            "published-time": "2026-12-16T17:11:30+00:00"
         },
         {
             "name": "pollora/ajax",
@@ -4426,31 +4429,31 @@
         },
         {
             "name": "pollora/framework",
-            "version": "v13.46.1",
+            "version": "v13.49.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Pollora/framework.git",
-                "reference": "dc41dee52cbc0271ef6f4404f961e8b8b3a2ca74"
+                "reference": "5b282cd266a1c6f8fa194a6e0df0e6460a9db96e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Pollora/framework/zipball/dc41dee52cbc0271ef6f4404f961e8b8b3a2ca74",
-                "reference": "dc41dee52cbc0271ef6f4404f961e8b8b3a2ca74",
+                "url": "https://api.github.com/repos/Pollora/framework/zipball/5b282cd266a1c6f8fa194a6e0df0e6460a9db96e",
+                "reference": "5b282cd266a1c6f8fa194a6e0df0e6460a9db96e",
                 "shasum": ""
             },
             "require": {
                 "cweagans/composer-patches": "^2.0",
-                "illuminate/auth": "^13.46",
-                "illuminate/config": "^13.46",
-                "illuminate/console": "^13.46",
-                "illuminate/database": "^13.46",
-                "illuminate/routing": "^13.46",
-                "illuminate/support": "^13.46",
+                "illuminate/auth": "^13.49",
+                "illuminate/config": "^13.49",
+                "illuminate/console": "^13.49",
+                "illuminate/database": "^13.49",
+                "illuminate/routing": "^13.49",
+                "illuminate/support": "^13.49",
                 "laravel/prompts": "^0.3.29",
                 "log1x/sage-directives": "^2.0",
-                "nwidart/laravel-modules": "^13.4",
+                "nwidart/laravel-modules": "^13.7",
                 "php": "^8.3",
-                "pollora/abilities": "^1.0",
+                "pollora/abilities": "^1.2",
                 "pollora/ajax": "^1.3.1 || ^2.0.1",
                 "pollora/assets": "^0.2",
                 "pollora/attributes": "^0.1.5 || ^1.0",
@@ -4471,7 +4474,7 @@
                 "pollora/wp-cli": "^0.1 || ^0.2 || ^1.0",
                 "pollora/wp-rest": "^2.0.4",
                 "roots/bedrock-autoloader": "^1.1",
-                "spatie/php-structure-discoverer": "^2.4",
+                "spatie/php-structure-discoverer": "^2.5",
                 "symfony/process": "^7.4 || ^8.0",
                 "watson/rememberable": "^7.1"
             },
@@ -4480,14 +4483,14 @@
                 "brain/monkey": "^2.8",
                 "driftingly/rector-laravel": "^2.6",
                 "larastan/larastan": "^3.16",
-                "laravel/pint": "^v1.32.3",
+                "laravel/pint": "^v1.33.0",
                 "mockery/mockery": "^1.6.15",
-                "orchestra/testbench": "^11.3.1",
+                "orchestra/testbench": "^11.5.1",
                 "pestphp/pest": "^v3.8.2",
                 "pestphp/pest-plugin-type-coverage": "^3.6.1",
                 "php-stubs/wordpress-stubs": "^7.2",
                 "phpstan/phpstan": "^2.4",
-                "pollora/harness": "^0.1.54",
+                "pollora/harness": "^0.1.56",
                 "symfony/var-dumper": "^7.4 || ^8.0",
                 "symplify/vendor-patches": "^12.1",
                 "szepeviktor/phpstan-wordpress": "*",
@@ -4566,8 +4569,8 @@
                 "issues": "https://github.com/Pollora/framework/issues",
                 "source": "https://github.com/Pollora/framework"
             },
-            "time": "2026-12-15T08:52:39+00:00",
-            "published-time": "2026-12-15T08:52:51+00:00"
+            "time": "2026-12-28T10:39:15+00:00",
+            "published-time": "2026-12-28T10:50:23+00:00"
         },
         {
             "name": "pollora/helper-overrider",
@@ -6147,16 +6150,16 @@
         },
         {
             "name": "spatie/php-structure-discoverer",
-            "version": "2.4.4",
+            "version": "2.5.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/spatie/php-structure-discoverer.git",
-                "reference": "fa2b7dae8e8a22c0306154c4b052420e054f7e2b"
+                "reference": "82ce4b3811e1733dfc979ca495066e8018ab7940"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/spatie/php-structure-discoverer/zipball/fa2b7dae8e8a22c0306154c4b052420e054f7e2b",
-                "reference": "fa2b7dae8e8a22c0306154c4b052420e054f7e2b",
+                "url": "https://api.github.com/repos/spatie/php-structure-discoverer/zipball/82ce4b3811e1733dfc979ca495066e8018ab7940",
+                "reference": "82ce4b3811e1733dfc979ca495066e8018ab7940",
                 "shasum": ""
             },
             "require": {
@@ -6170,8 +6173,8 @@
                 "illuminate/console": "^11.0|^12.0|^13.0",
                 "nunomaduro/collision": "^7.0|^8.8.3",
                 "orchestra/testbench": "^9.5|^10.8|^11.0",
-                "pestphp/pest": "^3.8|^4.0",
-                "pestphp/pest-plugin-laravel": "^3.2|^4.0",
+                "pestphp/pest": "^3.8|^4.0|^5.3.5",
+                "pestphp/pest-plugin-laravel": "^3.2|^4.0|^5.0.1",
                 "phpstan/extension-installer": "^1.4.3",
                 "phpstan/phpstan-deprecation-rules": "^1.2.1",
                 "phpstan/phpstan-phpunit": "^1.4.2",
@@ -6214,7 +6217,7 @@
             ],
             "support": {
                 "issues": "https://github.com/spatie/php-structure-discoverer/issues",
-                "source": "https://github.com/spatie/php-structure-discoverer/tree/2.4.4"
+                "source": "https://github.com/spatie/php-structure-discoverer/tree/2.5.0"
             },
             "funding": [
                 {
@@ -6222,8 +6225,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-06-15T07:14:32+00:00",
-            "published-time": "2026-06-15T07:14:59+00:00"
+            "time": "2026-12-18T12:21:09+00:00",
+            "published-time": "2026-12-18T12:21:56+00:00"
         },
         {
             "name": "symfony/clock",
@@ -11898,16 +11901,16 @@
         },
         {
             "name": "pollora/nectar",
-            "version": "v1.9.3",
+            "version": "v1.10.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Pollora/nectar.git",
-                "reference": "c0e80f9778ed3e3d0ce28b2ebcd7cc43e799a241"
+                "reference": "d7f794682322ccadd3c3a9d47f1ce3e18f4258f9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Pollora/nectar/zipball/c0e80f9778ed3e3d0ce28b2ebcd7cc43e799a241",
-                "reference": "c0e80f9778ed3e3d0ce28b2ebcd7cc43e799a241",
+                "url": "https://api.github.com/repos/Pollora/nectar/zipball/d7f794682322ccadd3c3a9d47f1ce3e18f4258f9",
+                "reference": "d7f794682322ccadd3c3a9d47f1ce3e18f4258f9",
                 "shasum": ""
             },
             "require": {
@@ -11923,7 +11926,7 @@
                 "orchestra/testbench": "^9.0|^10.0|^11.0",
                 "pestphp/pest": "^3.0",
                 "phpstan/phpstan": "^2.0",
-                "pollora/harness": "^0.1.41"
+                "pollora/harness": "^0.1.53"
             },
             "type": "library",
             "extra": {
@@ -11952,10 +11955,10 @@
             "description": "AI-powered development context for Pollora — guidelines, skills, and MCP tools for AI agents.",
             "support": {
                 "issues": "https://github.com/Pollora/nectar/issues",
-                "source": "https://github.com/Pollora/nectar/tree/v1.9.3"
+                "source": "https://github.com/Pollora/nectar/tree/v1.10.0"
             },
-            "time": "2026-12-03T14:22:18+00:00",
-            "published-time": "2026-12-03T14:28:31+00:00"
+            "time": "2026-12-18T10:01:48+00:00",
+            "published-time": "2026-12-18T10:10:11+00:00"
         },
         {
             "name": "sebastian/cli-parser",
@@ -13016,7 +13019,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-04T08:27:22+00:00"
+            "time": "2026-11-04T08:27:22+00:00",
+            "published-time": "2026-11-04T11:28:41+00:00"
         },
         {
             "name": "ta-tikoma/phpunit-architecture-test",
