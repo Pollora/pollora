@@ -5,13 +5,16 @@ All notable changes to the Pollora skeleton will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased](https://github.com/Pollora/pollora/compare/v13.49.0...main)
+## [Unreleased](https://github.com/Pollora/pollora/compare/v13.50.0...main)
+
+## [v13.50.0](https://github.com/Pollora/pollora/compare/v13.49.0...v13.50.0) - 2026-12-30
 
 ### Security
 - `composer.lock` locks `league/commonmark` 2.12.0 (medium advisory, 2.3.0 to 2.11.x); `composer audit` reports nothing.
 
 ### Changed
 
+- `composer.json` requires `pollora/framework` `^13.50.0` (it was `^13.49.0`), the release the lock pins. A new project installs framework **v13.50.0**; what changed is in the [framework's release notes](https://github.com/Pollora/framework/releases/tag/v13.50.0).
 - The lock pins **Laravel 13.50.0** (it pinned 13.49.0). An existing project gets it with `composer update laravel/framework --with-dependencies`.
 
 ## [v13.49.0](https://github.com/Pollora/pollora/compare/v13.46.3...v13.49.0) - 2026-12-28

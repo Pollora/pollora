@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "18f288e8907e42cf6da85554c23c0403",
+    "content-hash": "346e1143540359666780951cfca7e36a",
     "packages": [
         {
             "name": "barryvdh/laravel-ide-helper",
@@ -4436,26 +4436,26 @@
         },
         {
             "name": "pollora/framework",
-            "version": "v13.49.0",
+            "version": "v13.50.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Pollora/framework.git",
-                "reference": "5b282cd266a1c6f8fa194a6e0df0e6460a9db96e"
+                "reference": "8513807757b30d463de53b6c4bf0352fad0ef06b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Pollora/framework/zipball/5b282cd266a1c6f8fa194a6e0df0e6460a9db96e",
-                "reference": "5b282cd266a1c6f8fa194a6e0df0e6460a9db96e",
+                "url": "https://api.github.com/repos/Pollora/framework/zipball/8513807757b30d463de53b6c4bf0352fad0ef06b",
+                "reference": "8513807757b30d463de53b6c4bf0352fad0ef06b",
                 "shasum": ""
             },
             "require": {
                 "cweagans/composer-patches": "^2.0",
-                "illuminate/auth": "^13.49",
-                "illuminate/config": "^13.49",
-                "illuminate/console": "^13.49",
-                "illuminate/database": "^13.49",
-                "illuminate/routing": "^13.49",
-                "illuminate/support": "^13.49",
+                "illuminate/auth": "^13.50",
+                "illuminate/config": "^13.50",
+                "illuminate/console": "^13.50",
+                "illuminate/database": "^13.50",
+                "illuminate/routing": "^13.50",
+                "illuminate/support": "^13.50",
                 "laravel/prompts": "^0.3.29",
                 "log1x/sage-directives": "^2.0",
                 "nwidart/laravel-modules": "^13.7",
@@ -4497,7 +4497,7 @@
                 "pestphp/pest-plugin-type-coverage": "^3.6.1",
                 "php-stubs/wordpress-stubs": "^7.2",
                 "phpstan/phpstan": "^2.4",
-                "pollora/harness": "^0.1.56",
+                "pollora/harness": "^0.1.60",
                 "symfony/var-dumper": "^7.4 || ^8.0",
                 "symplify/vendor-patches": "^12.1",
                 "szepeviktor/phpstan-wordpress": "*",
@@ -4576,8 +4576,8 @@
                 "issues": "https://github.com/Pollora/framework/issues",
                 "source": "https://github.com/Pollora/framework"
             },
-            "time": "2026-12-28T10:39:15+00:00",
-            "published-time": "2026-12-28T10:50:23+00:00"
+            "time": "2026-12-30T09:06:14+00:00",
+            "published-time": "2026-12-30T09:16:10+00:00"
         },
         {
             "name": "pollora/helper-overrider",
