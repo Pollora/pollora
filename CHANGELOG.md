@@ -5,7 +5,9 @@ All notable changes to the Pollora skeleton will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased](https://github.com/Pollora/pollora/compare/v13.50.0...main)
+## [Unreleased](https://github.com/Pollora/pollora/compare/v13.50.1...main)
+
+## [v13.50.1](https://github.com/Pollora/pollora/compare/v13.50.0...v13.50.1) - 2026-12-30
 
 ### Fixed
 - `composer.lock` locks `pollora/discovery` 0.3.2, which scans a location by file name: the order of the providers, hooks and routes found no longer depends on the file system (`pollora status` printed them in a different order from one machine to another).
