@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "346e1143540359666780951cfca7e36a",
+    "content-hash": "cc125271c486c96e7ec8d810f6f92caa",
     "packages": [
         {
             "name": "barryvdh/laravel-ide-helper",
@@ -4324,16 +4324,16 @@
         },
         {
             "name": "pollora/discovery",
-            "version": "v0.3.1",
+            "version": "v0.3.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Pollora/discovery.git",
-                "reference": "4cc9c716c3d023beb8fe5db073136e226956b2ad"
+                "reference": "9303a925835cd6892780522d3172ace35185109b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Pollora/discovery/zipball/4cc9c716c3d023beb8fe5db073136e226956b2ad",
-                "reference": "4cc9c716c3d023beb8fe5db073136e226956b2ad",
+                "url": "https://api.github.com/repos/Pollora/discovery/zipball/9303a925835cd6892780522d3172ace35185109b",
+                "reference": "9303a925835cd6892780522d3172ace35185109b",
                 "shasum": ""
             },
             "require": {
@@ -4349,7 +4349,7 @@
                 "mockery/mockery": "^1.6.12",
                 "pestphp/pest": "^3.8.2",
                 "phpstan/phpstan": "^2.1.16",
-                "pollora/harness": "^0.1.35"
+                "pollora/harness": "^0.1.58"
             },
             "type": "library",
             "autoload": {
@@ -4381,8 +4381,8 @@
                 "issues": "https://github.com/Pollora/discovery/issues",
                 "source": "https://github.com/Pollora/discovery"
             },
-            "time": "2026-11-26T09:54:20+00:00",
-            "published-time": "2026-11-26T09:57:28+00:00"
+            "time": "2026-12-30T13:22:58+00:00",
+            "published-time": "2026-12-30T13:26:41+00:00"
         },
         {
             "name": "pollora/entity",
@@ -6808,16 +6808,16 @@
         },
         {
             "name": "symfony/finder",
-            "version": "v7.4.27",
+            "version": "v7.4.28",
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/finder.git",
-                "reference": "96a6702a7a52b7c6d90788eb601f3741bbc494f3"
+                "reference": "ca7f7db9baee40f61e357d58eab4355cf39c84b3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/finder/zipball/96a6702a7a52b7c6d90788eb601f3741bbc494f3",
-                "reference": "96a6702a7a52b7c6d90788eb601f3741bbc494f3",
+                "url": "https://api.github.com/repos/symfony/finder/zipball/ca7f7db9baee40f61e357d58eab4355cf39c84b3",
+                "reference": "ca7f7db9baee40f61e357d58eab4355cf39c84b3",
                 "shasum": ""
             },
             "require": {
@@ -6852,7 +6852,7 @@
             "description": "Finds files and directories via an intuitive fluent interface",
             "homepage": "https://symfony.com",
             "support": {
-                "source": "https://github.com/symfony/finder/tree/v7.4.27"
+                "source": "https://github.com/symfony/finder/tree/v7.4.28"
             },
             "funding": [
                 {
@@ -6872,8 +6872,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-11T14:29:01+00:00",
-            "published-time": "2026-12-16T08:29:25+00:00"
+            "time": "2026-12-29T17:10:05+00:00",
+            "published-time": "2026-12-30T10:58:29+00:00"
         },
         {
             "name": "symfony/http-foundation",
@@ -13249,7 +13249,7 @@
     },
     "platform-dev": {},
     "platform-overrides": {
-        "php": "8.3.0"
+        "php": "8.3.30"
     },
     "plugin-api-version": "2.11.0"
 }
