@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased](https://github.com/Pollora/pollora/compare/v13.50.0...main)
 
+### Fixed
+- `composer.lock` locks `pollora/discovery` 0.3.2, which scans a location by file name: the order of the providers, hooks and routes found no longer depends on the file system (`pollora status` printed them in a different order from one machine to another).
+
 ## [v13.50.0](https://github.com/Pollora/pollora/compare/v13.49.0...v13.50.0) - 2026-12-30
 
 ### Security
