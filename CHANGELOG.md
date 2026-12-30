@@ -10,6 +10,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Security
 - `composer.lock` locks `league/commonmark` 2.12.0 (medium advisory, 2.3.0 to 2.11.x); `composer audit` reports nothing.
 
+### Changed
+
+- The lock pins **Laravel 13.50.0** (it pinned 13.49.0). An existing project gets it with `composer update laravel/framework --with-dependencies`.
+
 ## [v13.49.0](https://github.com/Pollora/pollora/compare/v13.46.3...v13.49.0) - 2026-12-28
 
 ### Security
