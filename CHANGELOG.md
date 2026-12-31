@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [v13.50.2](https://github.com/Pollora/pollora/compare/v13.50.1...v13.50.2) - 2026-12-31
 
+### Security
+- `package-lock.json` locks the patched release of `ws` (high advisories); it is a build-time dependency.
+
 ### Fixed
 - `composer.json` requires `pollora/framework` `^13.50.1` (it was `^13.50.0`), the release the lock pins: a warning from WordPress or a plugin is logged to `storage/logs/wordpress.log` instead of answering 500. An existing project gets it with `composer update pollora/framework`; what changed is in the [framework's release notes](https://github.com/Pollora/framework/releases/tag/v13.50.1).
 
