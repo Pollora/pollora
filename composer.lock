@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "cc125271c486c96e7ec8d810f6f92caa",
+    "content-hash": "7d383be110018b87d487bac0379e79c4",
     "packages": [
         {
             "name": "barryvdh/laravel-ide-helper",
@@ -4436,16 +4436,16 @@
         },
         {
             "name": "pollora/framework",
-            "version": "v13.50.0",
+            "version": "v13.50.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Pollora/framework.git",
-                "reference": "8513807757b30d463de53b6c4bf0352fad0ef06b"
+                "reference": "3fd7d76a6fed138fd3377fc951a15cf7b67e3d6b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Pollora/framework/zipball/8513807757b30d463de53b6c4bf0352fad0ef06b",
-                "reference": "8513807757b30d463de53b6c4bf0352fad0ef06b",
+                "url": "https://api.github.com/repos/Pollora/framework/zipball/3fd7d76a6fed138fd3377fc951a15cf7b67e3d6b",
+                "reference": "3fd7d76a6fed138fd3377fc951a15cf7b67e3d6b",
                 "shasum": ""
             },
             "require": {
@@ -4466,7 +4466,7 @@
                 "pollora/attributes": "^0.1.5 || ^1.0",
                 "pollora/block-bindings": "^0.2",
                 "pollora/colt": "^11.1",
-                "pollora/discovery": "^0.1 || ^0.2 || ^0.3 || ^1.0",
+                "pollora/discovery": "^0.1 || ^0.2 || ^0.3 || ^0.4 || ^1.0",
                 "pollora/entity": "^2.0",
                 "pollora/helper-overrider": "^1.2",
                 "pollora/hook": "^2.0.3",
@@ -4576,8 +4576,8 @@
                 "issues": "https://github.com/Pollora/framework/issues",
                 "source": "https://github.com/Pollora/framework"
             },
-            "time": "2026-12-30T09:06:14+00:00",
-            "published-time": "2026-12-30T09:16:10+00:00"
+            "time": "2026-12-31T15:21:19+00:00",
+            "published-time": "2026-12-31T15:21:46+00:00"
         },
         {
             "name": "pollora/helper-overrider",
@@ -13249,7 +13249,7 @@
     },
     "platform-dev": {},
     "platform-overrides": {
-        "php": "8.3.30"
+        "php": "8.3.0"
     },
     "plugin-api-version": "2.11.0"
 }
